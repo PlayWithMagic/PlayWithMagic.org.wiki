@@ -1,14 +1,14 @@
-# Patrick Karjala
+Patrick Karjala
 * [Website](http://patrickakarjala.wordpress.com/)
 * [GitHub](https://github.com/pkarjala)
 * [pkarjala@hawaii.edu](mailto:pkarjala@hawaii.edu)
 
-# David Neely
+David Neely
 * [Website](http://davidneely.wordpress.com/)
 * [GitHub](https://github.com/davidkneely)
 * [davidics613@gmail.com](mailto:davidics613@gmail.com)
 
-# Mark Nelson
+Mark Nelson
 * [Website](http://mark.nelson.engineer/)
 * [GitHub](https://github.com/marknelsonengineer)
 * [mr_nelson@icloud.com](mailto:mr_nelson@icloud.com)
