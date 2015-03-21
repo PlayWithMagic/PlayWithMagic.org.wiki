@@ -6,7 +6,7 @@ Welcome to the PlayWithMagic wiki!
 
 ## Description
 
-PlayWithMagic allows magicians to share their effects with other magicians. User create a profile on the site. They log in and submit their effects to the site. Users are also encouraged to browse the site and star effects that they are interested in incorporating into their stage shows. Users are able to drag and drop effects to build stage shows from user submitted effects.
+PlayWithMagic allows magicians to share their effects with other magicians. Users create a profile on the site. They log in and submit their effects to the site. Users are also encouraged to browse the site and star effects that they are interested in incorporating into their stage shows. Users are able to drag and drop effects to build stage shows from user submitted effects.
 
 ## Deliverables
 
