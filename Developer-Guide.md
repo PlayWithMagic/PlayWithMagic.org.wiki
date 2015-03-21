@@ -4,11 +4,11 @@ As a team, we opted for a top navigation bar (over side navigation) because we f
 ###Development Environment
 
 ####Installing the Less CSS transpiler into IntelliJ
-You can read about LESS at lesscss.org and we highly recommend learning it to make life with CSS easier.  IntelliJ has built-in plugins for LESS that transpile LESS to CSS.
+You can read about LESS at [lesscss.org](https://lesscss.org) and we highly recommend learning it to make life with CSS easier.  IntelliJ has built-in plugins for LESS that transpile LESS to CSS.
 
 To install LESS, you'll need to have Node.js installed.  
   + About node:  nodejs.org
-  + Installing node:  github.com/joyent/node/wiki/Installing-Node.js-via-package-manager
+  + Installing node:  [github.com/joyent/node/wiki/Installing-Node.js-via-package-manager](github.com/joyent/node/wiki/Installing-Node.js-via-package-manager)
 
 Next, install less: 
 > npm install -g less
