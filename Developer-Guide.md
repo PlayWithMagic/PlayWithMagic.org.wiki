@@ -4,17 +4,17 @@ As a team, we opted for a top navigation bar (over side navigation) because we f
 ###Development Environment
 
 ####Installing the Less CSS transpiler into IntelliJ
-You can read about LESS at http://lesscss.org/ and we highly recommend learning it to make life with CSS easier.  IntelliJ has built-in plugins for LESS that transpile LESS to CSS.
+You can read about LESS at lesscss.org and we highly recommend learning it to make life with CSS easier.  IntelliJ has built-in plugins for LESS that transpile LESS to CSS.
 
 To install LESS, you'll need to have Node.js installed.  
-    About node:  nodejs.org
-    Installing node:  github.com/joyent/node/wiki/Installing-Node.js-via-package-manager
+  + About node:  nodejs.org
+  + Installing node:  github.com/joyent/node/wiki/Installing-Node.js-via-package-manager
 
 Next, install less: 
-    npm install -g less
+> npm install -g less
 Full instructions are at the lesscss.org website.  
 
-Instructions for setup in IntelliJ are at https://www.jetbrains.com/idea/help/transpiling-sass-less-and-scss-to-css.html
+Instructions for setup in IntelliJ are at www.jetbrains.com/idea/help/transpiling-sass-less-and-scss-to-css.html
 
 
 Which installs the less compiler.  Next, install the File Watchers plugin in IntelliJ by using the Preferences -> Plugins to search for File Watchers.  This will show that there's no local plugin, and direct you to search online.  Once you find and install it, it should do the rest from there.  I'll walk us through it tomorrow.
