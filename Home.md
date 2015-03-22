@@ -1,11 +1,15 @@
 Welcome to the PlayWithMagic wiki!
 
+## Description
+
+PlayWithMagic allows magicians to share their effects with other magicians. Users create a profile on the site. They log in and submit their effects to the site. Users are also encouraged to browse the site and star effects that they are interested in incorporating into their stage shows. Users are able to drag and drop effects to build stage shows from user submitted effects.
+
 ## Terminology Guide:
 - **Routine**: A self-contained magic trick.  Similar to a short story, routines tend to have characters, plot, a twist and a satisfying conclusion.  A routine can be silent (and still meet the previous requirements) or trans-lingual (the audience and the magician don't speak the same language).  Routines can be as short as a minute or as long as 15 minutes.
 - **Set**: A collection of routines oftentimes following a common theme.  Usually sets run at least 10 minutes and can go for more than an hour in some cases.  Sometimes a _show_ is one set and sometimes a _show_ is comprised of several sets.  Sets are sometimes called _acts_.
 - **Patter**: The story component of a routine.  Sometimes called dialogue, dressing or presentation.  Patter styles differ from magician to magician and set to set.
 - **Banter**: Ad-hoc interjections in a routine.  Often driven by audience response.
-- **Plot**: A categorization of stories.  See [The Seven Basic Plots](http://en.wikipedia.org/wiki/The_Seven_Basic_Plots)
+- **Plot**: A categorization of stories.  See [The Seven Basic Plots](http://en.wikipedia.org/wiki/The_Seven_Basic_Plots).
 - **Slight**: A secret move or technique.
 - **Handling**: An overt move or technique.
 - **Effect**: The type of magical effect that the audience sees.  Disappearance, transposition, torn-and-restored, etc.  See [Effect Classification](http://geniimagazine.com/wiki/index.php/Effect_Classification).
@@ -19,10 +23,6 @@ Welcome to the PlayWithMagic wiki!
 - **Misdirection**:  Techniques for controlling attention.  Usually unbeknownst to the audience.
 - **Venue**:  The location or type of audience.  See [Effect Classification](http://geniimagazine.com/wiki/index.php/Effect_Classification).
 
-
-## Description
-
-PlayWithMagic allows magicians to share their effects with other magicians. Users create a profile on the site. They log in and submit their effects to the site. Users are also encouraged to browse the site and star effects that they are interested in incorporating into their stage shows. Users are able to drag and drop effects to build stage shows from user submitted effects.
 
 ## Deliverables
 
