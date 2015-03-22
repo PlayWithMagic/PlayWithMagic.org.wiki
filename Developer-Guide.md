@@ -18,6 +18,18 @@ TODO:  Add more details
   + Installation instructions can be found at [confluence.jetbrains.com/display/IntelliJIDEA/Basics+and+Installation](https://confluence.jetbrains.com/display/IntelliJIDEA/Basics+and+Installation)
   + Videos can be found at [jetbrains.com/idea/documentation/](https://www.jetbrains.com/idea/documentation/)
 
+#### Recommended IntelliJ Packages
+  + JUnit
+  + LESS support
+  + Markdown
+  + Scala
+  + CheckStyle-IDEA
+  + CSS Support
+  + Database Tools and SQL
+  + File Watchers
+  + Git integration
+  + GitHub
+  + HTML Tools
 
 ####Installing the Less CSS transpiler into IntelliJ
 You can read about LESS at [lesscss.org](http://lesscss.org).  We highly recommend learning it to make life with CSS easier.  IntelliJ uses the File Watcher plugin to transpile LESS to CSS.
@@ -33,15 +45,20 @@ Full instructions are at the [lesscss.org](http://lesscss.org) website.
 Install the File Watchers IntelliJ plugin:
 From IntelliJ, go to Preferences -> Plugins to search for File Watchers.  This will show that there's no local plugin, and direct you to search online.  Once you find and install it, it should do the rest from there.
 
-Instructions for setup in IntelliJ are at www.jetbrains.com/idea/help/transpiling-sass-less-and-scss-to-css.html
+Instructions for setup in IntelliJ are at [www.jetbrains.com/idea/help/transpiling-sass-less-and-scss-to-css.html](www.jetbrains.com/idea/help/transpiling-sass-less-and-scss-to-css.html), 
 
-
-Which installs the less compiler.  Next, install the File Watchers plugin in IntelliJ by using the Preferences -> Plugins to search for File Watchers.  This will show that there's no local plugin, and direct you to search online.  Once you find and install it, it should do the rest from there.  
+which installs the less compiler.  Next, install the File Watchers plugin in IntelliJ by using the Preferences -> Plugins to search for File Watchers.  This will show that there's no local plugin, and direct you to search online.  Once you find and install it, it should do the rest from there.  
 
 ####IntelliJ
-Recommended IntelliJ packages include:
-TODO
+### Code Conventions
+The project's coding style is derived from [The Elements of Java Style](http://www.amazon.com/Elements-Java-Style-Reference-Library/dp/0521777682).
 
+The project uses: 
+  + Tab size:  2 spaces
+  + Indent:  2 spaces
+  + Continuation indent:  4 spaces.
+
+(In IntelliJ, this can be found at Preferences > Editor > Code Style)
 
 ####Development Environment Notes
 The application was originally developed on individual Macs.  There are no reasons why the application could not be modified from a Windows or Linux platform, but we haven't done it yet.
