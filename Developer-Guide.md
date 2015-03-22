@@ -31,7 +31,7 @@ TODO:  Add more details
   + GitHub
   + HTML Tools
 
-####Installing the Less CSS transpiler into IntelliJ
+####Installing the Less CSS Transpiler into IntelliJ
 You can read about LESS at [lesscss.org](http://lesscss.org).  We highly recommend learning it to make life with CSS easier.  IntelliJ uses the File Watcher plugin to transpile LESS to CSS.
 
 To install LESS, you'll need to have Node.js installed.  
@@ -43,22 +43,22 @@ Install less:
 Full instructions are at the [lesscss.org](http://lesscss.org) website.  
 
 Install the File Watchers IntelliJ plugin:
-From IntelliJ, go to Preferences -> Plugins to search for File Watchers.  This will show that there's no local plugin, and direct you to search online.  Once you find and install it, it should do the rest from there.
 
-Instructions for setup in IntelliJ are at [www.jetbrains.com/idea/help/transpiling-sass-less-and-scss-to-css.html](www.jetbrains.com/idea/help/transpiling-sass-less-and-scss-to-css.html), 
+From IntelliJ, go to Preferences > Plugins to search for File Watchers.  This will show that there's no local plugin, and direct you to search online.  Once you find and install it, it should do the rest from there.
 
-which installs the less compiler.  Next, install the File Watchers plugin in IntelliJ by using the Preferences -> Plugins to search for File Watchers.  This will show that there's no local plugin, and direct you to search online.  Once you find and install it, it should do the rest from there.  
+Instructions for setup in IntelliJ are at [www.jetbrains.com/idea/help/transpiling-sass-less-and-scss-to-css.html](www.jetbrains.com/idea/help/transpiling-sass-less-and-scss-to-css.html).
 
-####IntelliJ
+Be sure the path is correct in Preferences > Tools > File Watchers > LESS > Program.  The less compiler (`lessc`) may need to be changed to `/usr/local/bin/lessc`.
+
 ### Code Conventions
 The project's coding style is derived from [The Elements of Java Style](http://www.amazon.com/Elements-Java-Style-Reference-Library/dp/0521777682).
 
 The project uses: 
   + Tab size:  2 spaces
   + Indent:  2 spaces
-  + Continuation indent:  4 spaces.
+  + Continuation Indent:  4 spaces.
 
-(In IntelliJ, this can be found at Preferences > Editor > Code Style)
+(In IntelliJ, these settings can be found at Preferences > Editor > Code Style)
 
 ####Development Environment Notes
 The application was originally developed on individual Macs.  There are no reasons why the application could not be modified from a Windows or Linux platform, but we haven't done it yet.
