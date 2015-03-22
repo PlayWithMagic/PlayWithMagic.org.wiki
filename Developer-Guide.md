@@ -1,6 +1,8 @@
 ###Design Decisions
 As a team, we opted for a top navigation bar (over side navigation) because we felt that having the left-side real-estate would be better used for page content.
 
+The team selected a flat look-and-feel for the application as opposed to a skeuomorphic design. 
+
 ###Development Environment
 
 ####Installing the Less CSS transpiler into IntelliJ
