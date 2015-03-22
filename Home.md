@@ -1,17 +1,16 @@
 Welcome to the PlayWithMagic wiki!
 
 ## Terminology Guide:
-**Effects**: Attributes of Magic acts.
-Routine: Blob
-Set: Blob
-Method: Blob
-Slight: Blob
-Banter: Blob
-Plot: Blob
-Handling: Blob
-Gaff: blob
-Attribution: Blob
-Reset: Blob
+- Routine: Blob
+- Set: Blob
+- Method: Blob
+- Slight: Blob
+- Banter: Blob
+- Plot: Blob
+- Handling: Blob
+- Gaff: blob
+- Attribution: Blob
+- Reset: Blob
 
 
 ## Description
