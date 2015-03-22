@@ -8,6 +8,7 @@ Welcome to the PlayWithMagic wiki!
 - Plot: A categorization of stories.  See [The Seven Basic Plots](http://en.wikipedia.org/wiki/The_Seven_Basic_Plots)
 - Slight: A secret move or technique.
 - Handling: An overt move or technique.
+- Effect: The type of magical effect that the audience sees.  Disappearance, transposition, torn-and-restored, etc.  See [Effect Classification](http://geniimagazine.com/wiki/index.php/Effect_Classification).
 - Method: The overarching 'secret' of a magic trick.  Usually comprised of a combination of slights and handlings.
 - Gaff: A gimmick designed to look like something real while accomplishing a secret task.  Sometimes called a prop.
 - Attribution: Very important in the magic community. Giving credit to the magician who invented a particular method or routine.  This is distinct from whom the magician might have learned the routine from.
@@ -16,6 +17,7 @@ Welcome to the PlayWithMagic wiki!
 - Dirty: When an object is being concealed.  For example, a "vanished" object is hidden in the magicians palm.
 - Flourish:  A showy move which displays handling skills.
 - Misdirection:  Techniques for controlling attention.  Usually unbeknownst to the audience.
+- Venue:  The location or type of audience.  See [Effect Classification](http://geniimagazine.com/wiki/index.php/Effect_Classification).
 
 
 ## Description
