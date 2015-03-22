@@ -14,17 +14,18 @@ TODO:  Add more details
 ###Development Environment
 
 ####Installing the Less CSS transpiler into IntelliJ
-You can read about LESS at [lesscss.org](http://lesscss.org) and we highly recommend learning it to make life with CSS easier.  IntelliJ has built-in plugins for LESS that transpile LESS to CSS.
+You can read about LESS at [lesscss.org](http://lesscss.org).  We highly recommend learning it to make life with CSS easier.  IntelliJ uses the File Watcher plugin to transpile LESS to CSS.
 
 To install LESS, you'll need to have Node.js installed.  
   + About node:  [nodejs.org](https://nodejs.org/download/)
   + Installing node:  [github.com/joyent/node/wiki/Installing-Node.js-via-package-manager](https://github.com/joyent/node/wiki/Installing-Node.js-via-package-manager)
 
-Next, install less: 
+Install less: 
 > npm install -g less
 Full instructions are at the [lesscss.org](http://lesscss.org) website.  
 
-IntelliJ will invoke the less transpolar through the File Watchers plugin.  
+Install the File Watchers IntelliJ plugin:
+From IntelliJ, go to Preferences -> Plugins to search for File Watchers.  This will show that there's no local plugin, and direct you to search online.  Once you find and install it, it should do the rest from there.
 
 Instructions for setup in IntelliJ are at www.jetbrains.com/idea/help/transpiling-sass-less-and-scss-to-css.html
 
@@ -38,4 +39,3 @@ TODO
 
 ####Development Environment Notes
 The application was originally developed on individual Macs.  There are no reasons why the application could not be modified from a Windows or Linux platform, but we haven't done it yet.
-
