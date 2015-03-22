@@ -22,3 +22,7 @@ Instructions for setup in IntelliJ are at www.jetbrains.com/idea/help/transpilin
 
 
 Which installs the less compiler.  Next, install the File Watchers plugin in IntelliJ by using the Preferences -> Plugins to search for File Watchers.  This will show that there's no local plugin, and direct you to search online.  Once you find and install it, it should do the rest from there.  
+
+####Development Environment Notes
+The application was originally developed on individual Macs.  There are no reasons why the application could not be modified from a Windows or Linux platform, but we haven't done it yet.
+
