@@ -16,7 +16,7 @@ TODO:  Add more details
 #### Install the IntelliJ Integrated Development Environment (IDE)
   + You can download the IntelliJ IDE from [jetbrains.com/idea/download/](https://www.jetbrains.com/idea/download/)
   + Installation instructions can be found at [confluence.jetbrains.com/display/IntelliJIDEA/Basics+and+Installation](https://confluence.jetbrains.com/display/IntelliJIDEA/Basics+and+Installation)
-
+  + Videos can be found at [jetbrains.com/idea/documentation/](https://www.jetbrains.com/idea/documentation/)
 
 
 ####Installing the Less CSS transpiler into IntelliJ
