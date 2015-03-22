@@ -2,7 +2,7 @@ Welcome to the PlayWithMagic wiki!
 
 ## Description
 
-PlayWithMagic allows magicians to share their effects with other magicians. Users create a profile on the site. They log in and submit their effects to the site. Users are also encouraged to browse the site and star effects that they are interested in incorporating into their stage shows. Users are able to drag and drop effects to build stage shows from user submitted effects.
+PlayWithMagic allows magicians to share their routines with other magicians. Users create a profile on the site. They log in and submit their routines to the site. Users are also encouraged to browse the site and star routines that they are interested in incorporating into their stage shows. Users are able to drag and drop routines to build stage shows from user submitted routines.
 
 ## Terminology Guide:
 - **Routine**: A self-contained magic trick.  Similar to a short story, routines tend to have characters, plot, a twist and a satisfying conclusion.  A routine can be silent (and still meet the previous requirements) or trans-lingual (the audience and the magician don't speak the same language).  Routines can be as short as a minute or as long as 15 minutes.
