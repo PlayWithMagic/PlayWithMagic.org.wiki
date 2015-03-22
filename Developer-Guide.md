@@ -3,6 +3,14 @@ As a team, we opted for a top navigation bar (over side navigation) because we f
 
 The team selected a flat look-and-feel for the application as opposed to a skeuomorphic design. 
 
+###Installing Your Own Version
+If you want to install this open source application on your own servers, here's how you'd go about it:
+
+1. Install the Development Environment
+2. Bringup the Database
+3. Start the Play Runtime
+TODO:  Add more details
+
 ###Development Environment
 
 ####Installing the Less CSS transpiler into IntelliJ
