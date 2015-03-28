@@ -1,7 +1,7 @@
 ###Regular Team Meetings
-* Tues @ 4:30 - Patrick's Office (College of Education)
-* Wed @ 4:30 - Patrick's Office 
-* Friday @ 4:30 - Patrick's Office
+* Tues @ 4:30 - Skype
+* Wed @ 4:30 - Graduate Lounge
+* Friday @ 4:30 - Skype
 
 ### Patrick Karjala
 * [Website](http://patrickakarjala.wordpress.com/)
