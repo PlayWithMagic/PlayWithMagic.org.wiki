@@ -6,7 +6,7 @@
 ### Patrick Karjala
 * [Website](http://patrickakarjala.wordpress.com/)
 * [GitHub](https://github.com/pkarjala)
-* [pkarjala@hawaii.edu](mailto:pkarjala@hawaii.edu)
+* [pkarjala@gmail.com](mailto:pkarjala@gmail.com)
 
 ### David Neely
 * [Website](http://davidneely.wordpress.com/)
