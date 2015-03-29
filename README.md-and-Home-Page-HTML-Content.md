@@ -31,7 +31,7 @@ The old README.md file has been transitioned to the Project Home Page.  Here's s
 > Need to add this link into the Readme file:
 > http://playwithmagic.github.io/PlayWithMagic/
 
-The original content for PlayWithMagic's home page is in Home-Page.md in the project source root directory.
+The original content for PlayWithMagic's home page is in /doc/Home-Page.md.
 
 We are doing this because we don't want to duplicate the content of the old README.md file on the home page and keep both in sync.
 
