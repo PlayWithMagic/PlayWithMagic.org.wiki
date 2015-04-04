@@ -60,5 +60,16 @@ The project uses:
 
 (In IntelliJ, these settings can be found at Preferences > Editor > Code Style)
 
+### User Interface Conventions
+Labels within the UI will capitalize All First Letters.  For example:
+  + First Name
+  + Last Name
+
+Also, options within lists will use the same convention:
+  + Fully Surrounded
+  + Partially Surrounded
+  + Requires Specific Angles
+
+
 ####Development Environment Notes
 The application was originally developed on individual Macs.  There are no reasons why the application could not be modified from a Windows or Linux platform, but we haven't done it yet.
