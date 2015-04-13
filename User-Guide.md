@@ -16,7 +16,7 @@ This will take you to the Routine Creation page.  Fill in all of the applicable 
 
 ## Browsing Routines
 
-The Routine List can be accessed at any point by clicking the "Browse Routines" item in the menu bar.  Here you can view all submitted Routines that you and other Magicians have created.  To view any applicable Routine, click on the name of that Routine.  To update a Routine, click on the Edit button to the right of the Routine.  To delete a Routine, click on the Delete button to the right of the Routine.  **Be careful, as once a Routine is Deleted, it cannot be restored!**
+The Routine List can be accessed by clicking the "Browse Routines" item in the menu bar.  Here you can view all submitted Routines that you and other Magicians have created.  To view any applicable Routine, click on the name of that Routine.  To update a Routine, click on the Edit button to the right of the Routine.  To delete a Routine, click on the Delete button to the right of the Routine.  **Be careful, as once a Routine is Deleted, it cannot be restored!**
 
 ## Creating Sets
 
@@ -26,4 +26,10 @@ To create a new Set, click on "Logged in Username" in the menu bar and select "B
 
 ## Browsing Sets
 
-The Set List can be accessed at any point by clicking on the "Browse Sets" item in the menu bar.  Here you can view all submitted Sets that you and other Magicians have created.  To view any applicable Set, click on the name of that Set.  To update a Set, click on the Edit button to the right of the Set.  To delete a Set, click on the Delete button to the right of the Set.  **Be careful, as once a Set is Deleted, it cannot be restored!**
+The Set List can be accessed by clicking on the "Browse Sets" item in the menu bar.  Here you can view all submitted Sets that you and other Magicians have created.  To view any applicable Set, click on the name of that Set.  To update a Set, click on the Edit button to the right of the Set.  To delete a Set, click on the Delete button to the right of the Set.  **Be careful, as once a Set is Deleted, it cannot be restored!**
+
+## Help and About
+
+The Help page may be accessed by clicking on the ? icon in the menu bar (or the Help item if viewing on Mobile) to view information about how to use the website natively.
+
+The about page may be viewed from the home page of the website by clicking the "About Play With Magic" link located in the footer.  This page lists info about how the site was developed, who contributed, and attribution for images used throughout the website.
