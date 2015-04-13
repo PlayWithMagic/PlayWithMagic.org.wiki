@@ -12,7 +12,11 @@ Follow the on-screen instructions to fill out your account details.  Note that y
 
 A Routine is a specific Magic Trick or Effect.  To add your own Routine, click on the "Logged in Username" menu in the upper right hand corner and click "Create Routine".
 
-This will take you to the Routine Creation page.  Fill in all of the applicable details about your Routine, and be sure to be thorough!  Other magicians will also be reading your posted Routine, and may want to learn how to do the Routine that you're posting.  Once you've finished filling in the Routine data, click "Add" at the bottom of the screen.
+This will take you to the Routine Creation page.  Fill in all of the applicable details about your Routine, and be sure to be thorough!  Other magicians will also be reading your posted Routine, and may want to learn how to do the Routine that you're posting.
+
+If you wish, you may also add Materials to a Routine.  Make sure that you've filled in the Name, Description, and the Duration for the Routine, then click on the "Add Material" button at the top of the Materials list.  This will take you to the Add Material page, where you can create a new Material to add to your Routine.  Fill in the Material information, then click the Add button to save it.  You may repeat this for each Material that your Routine requires.
+
+Once you've finished filling in the Routine data and adding Materials, click "Add" at the bottom of the Create Routine screen.
 
 ## Browsing Routines
 
