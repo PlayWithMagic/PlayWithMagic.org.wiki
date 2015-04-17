@@ -31,7 +31,13 @@ The Routine List can be accessed by clicking the "Browse Routines" item in the m
 
 A Set is a series of Routines that have been grouped together to be performed, usually in a specific manner and with a story involved.  This story is known as "patter" in the community.
 
-To create a new Set, click on "Logged in Username" in the menu bar and select "Build Set."  From here, give your Set a name and a description.  Then select the Routines that you would like to be in the Set; note that you must select at least one Routine.  Once you have selected the applicable Routines, click the Add button to create your Set!
+To create a new Set:
+
+1. Click on "Logged in Username" in the menu bar and select "Build Set."  
+2. Give your Set a name and a description.
+3. Select the Routines that you would like to be in the Set; note that you must select at least one Routine.
+4. Select the applicable Routines.
+5. Click the Add button to create your Set!
 
 ## Browsing Sets
 
