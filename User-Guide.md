@@ -41,7 +41,11 @@ To create a new Set:
 
 ## Browsing Sets
 
-The Set List can be accessed by clicking on the "Browse Sets" item in the menu bar.  Here you can view all submitted Sets that you and other Magicians have created.  To view any applicable Set, click on the name of that Set.  To update a Set, click on the Edit button to the right of the Set.  To delete a Set, click on the Delete button to the right of the Set.
+The Set List can be accessed by clicking on the "Browse Sets" item in the menu bar.  Here you can view all submitted Sets that you and other Magicians have created.  
+
+* View a Set by clicking on the name of that Set.
+* Update a Set by clicking on the Edit button to the right of the Set.
+* Delete a Set by clicking on the Delete button to the right of the Set.
 
 **Be careful, as once a Set is Deleted, it cannot be restored!**
 
