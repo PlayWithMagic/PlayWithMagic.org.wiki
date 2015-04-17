@@ -4,9 +4,8 @@
 
 To get started, please go to the homepage URL at [http://www.playwithmagic.org/](http://www.playwithmagic.org).
 
-Create an account by clicking on the "Join the Community Today!" button directly underneath the main search bar.
-
-Follow the on-screen instructions to fill out your account details.  Note that you only need to fill out the Required items to start--you may add the remainder and update them at a later time!
+1. Create an account by clicking on the "Join the Community Today!" button directly underneath the main search bar.
+2. Follow the on-screen instructions to fill out your account details.  Note that you only need to fill out the Required items to start--you may add the remainder and update them at a later time!
 
 ## Creating Routines
 
