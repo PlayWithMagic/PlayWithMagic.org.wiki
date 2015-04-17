@@ -9,7 +9,9 @@ To get started, please go to the homepage URL at [http://www.playwithmagic.org/]
 
 ## Creating Routines
 
-A Routine is a specific Magic Trick or Effect.  To add your own Routine, 
+A Routine is a specific Magic Trick or Effect.  
+
+To add your own Routine:
 
 1. Click on the "Logged in Username" menu in the upper right hand corner and click "Create Routine".
 2. Fill in all of the applicable details about your Routine, and be sure to be thorough!  Other magicians will also be reading your posted Routine, and may want to learn how to do the Routine that you're posting.
