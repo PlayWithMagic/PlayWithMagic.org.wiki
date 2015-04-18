@@ -14,4 +14,4 @@ The [User Guide](https://github.com/PlayWithMagic/PlayWithMagic.org/wiki/User-Gu
 
 PlayWithMagic.org is built using Java and Scala on the [Play Framework](https://www.playframework.com/).  Developers wishing to contribute to the project or install their own instance of PlayWithMagic.org should consult the [Developer Guide](https://github.com/PlayWithMagic/PlayWithMagic.org/wiki/Developer-Guide).
 
-Developers should also familiarize themselves with the [data model](https://github.com/PlayWithMagic/PlayWithMagic.org/wiki/Datamodel), 
+Developers should also familiarize themselves with the [data model](https://github.com/PlayWithMagic/PlayWithMagic.org/wiki/Datamodel).
