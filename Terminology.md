@@ -1,5 +1,5 @@
+Like any community, Magicians have their own terminology to refer to various things.  Here's a helpful guide.
 
-## Terminology:
 - **Routine**: A self-contained magic trick.  Similar to a short story, routines tend to have characters, plot, a twist and a satisfying conclusion.  A routine can be silent (and still meet the previous requirements) or trans-lingual (the audience and the magician don't speak the same language).  Routines can be as short as a minute or as long as 15 minutes.
 - **Set**: A collection of routines oftentimes following a common theme.  Usually sets run at least 10 minutes and can go for more than an hour in some cases.  Sometimes a _show_ is one set and sometimes a _show_ is comprised of several sets.  Sets are sometimes called _acts_.
 - **Patter**: The story component of a routine.  Sometimes called dialogue, dressing or presentation.  Patter styles differ from magician to magician and set to set.
