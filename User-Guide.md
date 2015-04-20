@@ -1,5 +1,7 @@
 # Welcome to Play With Magic
 
+![Home Page - Desktop](https://cloud.githubusercontent.com/assets/10734935/7237472/5d10cb26-e737-11e4-9ba9-fde73b4e8672.png)
+
 ## Account Creation
 
 To get started, please go to the homepage URL at [http://www.playwithmagic.org/](http://www.playwithmagic.org).
