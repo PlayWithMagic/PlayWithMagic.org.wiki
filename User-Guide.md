@@ -94,4 +94,7 @@ Mobile        | ![Mobile](https://cloud.githubusercontent.com/assets/10734935/72
 
 The about page may be viewed from the home page of the website by clicking the "About Play With Magic" link located in the footer.  This page lists info about how the site was developed, who contributed, and attribution for images used throughout the website.
 
-![About - Desktop Screenshot](https://cloud.githubusercontent.com/assets/10734935/7237793/92de698c-e739-11e4-8287-e76b6070fa6f.png)
+ScreenType    | Screenshot
+-------------- | ----------------
+Desktop       | ![Desktop](https://cloud.githubusercontent.com/assets/10734935/7237793/92de698c-e739-11e4-8287-e76b6070fa6f.png)
+Mobile        | ![Mobile](https://cloud.githubusercontent.com/assets/10734935/7238067/a29e967e-e73b-11e4-8c92-935186a97a60.png)
