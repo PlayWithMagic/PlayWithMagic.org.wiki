@@ -182,4 +182,6 @@ Add the fields to ViewRoutine.scala.html
 ```
 ...and then test this.
 
+### Update the Unit Tests
+It's great that you've added the new fields.  Although it's fully functional, you're not done yet.  You need to update a unit test to make sure future developers don't break your new code.
 
