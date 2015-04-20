@@ -29,6 +29,8 @@ To add your own Routine:
 
 The Routine List can be accessed by clicking the "Browse Routines" item in the menu bar.  Here you can view all submitted Routines that you and other Magicians have created.  
 
+![Browsing Routines - Desktop](https://cloud.githubusercontent.com/assets/10734935/7237590/3a49d122-e738-11e4-9134-5c379954859d.png)
+
 * View a routine by clicking on the name of that Routine.  
 * Update a Routine, click on the Edit button to the right of the Routine.
 * Delete a routine by clicking on the Delete button to the right of the Routine.
