@@ -16,7 +16,7 @@ Once you've found the current head, you should create your own private developme
 Let's get started:
   1. Switch to the head branch.
      
-`git checkout Milestone-2`
+     `git checkout Milestone-2`
 
   2. Create your development branch.
 
@@ -54,5 +54,27 @@ Open models/Routine.java and add three private Strings:
 private String placement;          /* What routines would you put next to this. */
 private String choices;            /* Why did you make some of the choices you made in the design of this routine. */`
 
+Next, add Getters and Setters for each new field.  Here's a sample:
+```
+  /**
+   * Get the inspiration field for the routine.
+   * 
+   * @return The inspiration field for the routine.
+   */
+  public String getInspiration() {
+    return inspiration;
+  }
+
+  /**
+   * Set the inspiration field for the routine.
+   * 
+   * @param inspiration the inspiration field for the routine.
+   */
+  public void setInspiration(String inspiration) {
+    this.inspiration = inspiration;
+  }
+```
+
+When you're done, run Checkstyle on the file to make sure everything's up-to-date.
 
 
