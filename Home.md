@@ -2,7 +2,7 @@ Welcome to the PlayWithMagic.org wiki!
 
 ## Overview
 
-PlayWithMagic.org is a website framework that allows magicians to share their routines with other magicians.
+PlayWithMagic.org is a website that allows magicians to share their routines with other magicians.
 
 It is the back end of the live website at [http://www.playwithmagic.org/](http://www.playwithmagic.org/).
 
