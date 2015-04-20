@@ -67,4 +67,6 @@ The Set List can be accessed by clicking on the "Browse Sets" item in the menu b
 
 The Help page may be accessed by clicking on the ? icon in the menu bar (or the Help item if viewing on Mobile) to view information about how to use the website natively.
 
+![Help - Desktop Screenshot](https://cloud.githubusercontent.com/assets/10734935/7237754/4be2b11e-e739-11e4-9eb3-e46c89087b4f.png)
+
 The about page may be viewed from the home page of the website by clicking the "About Play With Magic" link located in the footer.  This page lists info about how the site was developed, who contributed, and attribution for images used throughout the website.
