@@ -19,11 +19,10 @@ Let's get started:
      `git checkout Milestone-2`
 
   2. Create your development branch.
-
-     `git branch routineViewingAngles`
-
-     `git checkout routineViewingAngles`
-
+```
+     git branch routineViewingAngles
+     git checkout routineViewingAngles
+```
 << Picture >>
 
   3. Start with a clean slate
@@ -77,4 +76,40 @@ Next, add Getters and Setters for each new field.  Here's a sample:
 
 When you're done, run Checkstyle on the file to make sure everything's up-to-date.
 
+
+### The HTML Form Backing Class
+One would think that HTML forms are easy...  They are, generally easy to _use_, but they are quite tricky to program.  The important thing to remember with HTML forms is that all of the data that flows in/out of the fields are all strings.  Dates, integers, multi-line text fields, etc., are all strings.  An HTML form backing class helps translate data stored in the model to/from HTML strings/forms.
+
+Open views/formdata/RoutineFormData.java
+
+One neat thing about Play, Scala and HTML forms is that you can do some rudimentary front-end validation in this class.  For example, note the use of the @Required and @MaxLength modifiers.  These will automatically validate the HTML form data for you.  It's much better to do it here than for the database to reject the record later -- that would generate a cryptic error message for the user.  
+
+The other thing about HTML form backing classes is that the fields are public.  Normally, this is indicative of sloppy programming (it would be if this were a model class, for example).  However, Play requires direct access to the fields.  Because this is simply a backing class, it's OK.
+
+Here's an example of one backing class field:
+```
+  /**
+   * What was the inspiration for this routine.
+   */
+  @MaxLength(value = GlobalDbInfo.MAX_LONG_TEXT_LENGTH,
+      message = "This must be really inspiring.  Unfortunately, this field can't be more than " + GlobalDbInfo.MAX_LONG_TEXT_LENGTH + " characters.")
+  public String inspiration;        /* What was the inspiration for this routine. */
+  
+```
+
+There is another method (it's actually one of the constructors) `RoutineFormData(Routine routine)` that needs some work.  This constructor populates data from a Routine model object into the backing class.  You need to add the new fields in here.
+```
+  public RoutineFormData(Routine routine) {
+    id = routine.getId();
+    name = routine.getName();
+  ...stuff deleted...
+    inspiration = routine.getInspiration();
+    placement = routine.getPlacement();
+    choices = routine.getChoices();
+  }
+```
+
+### The database
+
+Open models/routineDB.java... in a method called addRoutines...
 
