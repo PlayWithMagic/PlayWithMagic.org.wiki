@@ -41,6 +41,8 @@ The Routine List can be accessed by clicking the "Browse Routines" item in the m
 
 A Set is a series of Routines that have been grouped together to be performed, usually in a specific manner and with a story involved.  This story is known as "patter" in the community.
 
+![Creating Sets - Desktop screenshot](https://cloud.githubusercontent.com/assets/10734935/7237676/d3bc3368-e738-11e4-9c40-4e149efce1db.png)
+
 To create a new Set:
 
 1. Click on "Logged in Username" in the menu bar and select "Build Set."  
