@@ -185,3 +185,31 @@ Add the fields to ViewRoutine.scala.html
 ### Update the Unit Tests
 It's great that you've added the new fields.  Although it's fully functional, you're not done yet.  You need to update a unit test to make sure future developers don't break your new code.
 
+Unit tests have something similar to a backing class.  The tests have 'scaffolding' that puts data into HTML fields.
+
+In test/tests/pages/EditRoutinePage.java, edit a method called `submitForm`:
+```
+    fill("#inspiration").with(routine.getInspiration());
+    fill("#placement").with(routine.getPlacement());
+    fill("#choices").with(routine.getChoices());
+```
+...and another method called `testContents`:
+```
+    assertThat(browser.pageSource()).contains(routine.getInspiration());
+    assertThat(browser.pageSource()).contains(routine.getPlacement());
+    assertThat(browser.pageSource()).contains(routine.getChoices());
+```
+
+With the scaffolding in place, it's time to perform the tests.
+In test/tests/BasicRoutineTests.java, find the constructor called BasicRoutineTests
+```
+    routine1.setInspiration("Test Inspiration");
+    routine1.setPlacement("Test Placement");
+    routine1.setChoices("Test Choices");
+```
+and
+```
+    routine2.setInspiration("Test Inspiration 02");
+    routine2.setPlacement("Test Placement 02");
+    routine2.setChoices("Test Choices 02");
+```
