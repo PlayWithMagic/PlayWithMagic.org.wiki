@@ -21,7 +21,10 @@ Mobile        | ![Mobile](https://cloud.githubusercontent.com/assets/10734935/72
 
 A Routine is a specific Magic Trick or Effect.
 
-![Routing Creation - Desktop](https://cloud.githubusercontent.com/assets/10734935/7237544/ee66f852-e737-11e4-8dee-8de2ee646ad1.png)  
+ScreenType    | Screenshot
+-------------- | ----------------
+Desktop       | ![Desktop](https://cloud.githubusercontent.com/assets/10734935/7237544/ee66f852-e737-11e4-8dee-8de2ee646ad1.png) 
+Mobile        | ![Mobile](https://cloud.githubusercontent.com/assets/10734935/7238061/a2870018-e73b-11e4-9a7b-77d33bea426a.png)
 
 To add your own Routine:
 
