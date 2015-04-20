@@ -11,8 +11,8 @@ To get started, please go to the homepage URL at [http://www.playwithmagic.org/]
 
 ScreenType    | Screenshot
 -------------- | ----------------
-Desktop       | ![Desktop](https://cloud.githubusercontent.com/assets/10734935/7237511/a88591cc-e737-11e4-8c01-f4261af2c4c9.png)
-Mobile        | ![Mobile](https://cloud.githubusercontent.com/assets/10734935/7238060/a285f358-e73b-11e4-8089-3c46b09d6c6c.png)
+Desktop       | ![Desktop](https://raw.githubusercontent.com/PlayWithMagic/PlayWithMagic.org/master/doc/images/createUserDesktop.png)
+Mobile        | ![Mobile](https://raw.githubusercontent.com/PlayWithMagic/PlayWithMagic.org/master/doc/images/createUserMobile.png)
 
 1. Create an account by clicking on the "Join the Community Today!" button directly underneath the main search bar.
 2. Follow the on-screen instructions to fill out your account details.  Note that you only need to fill out the Required items to start--you may add the remainder and update them at a later time!
@@ -23,8 +23,8 @@ A Routine is a specific Magic Trick or Effect.
 
 ScreenType    | Screenshot
 -------------- | ----------------
-Desktop       | ![Desktop](https://cloud.githubusercontent.com/assets/10734935/7237544/ee66f852-e737-11e4-8dee-8de2ee646ad1.png) 
-Mobile        | ![Mobile](https://cloud.githubusercontent.com/assets/10734935/7238061/a2870018-e73b-11e4-9a7b-77d33bea426a.png)
+Desktop       | ![Desktop](https://raw.githubusercontent.com/PlayWithMagic/PlayWithMagic.org/master/doc/images/createRoutineDesktop.png) 
+Mobile        | ![Mobile](https://raw.githubusercontent.com/PlayWithMagic/PlayWithMagic.org/master/doc/images/createRoutineMobile.png)
 
 To add your own Routine:
 
@@ -40,8 +40,8 @@ The Routine List can be accessed by clicking the "Browse Routines" item in the m
 
 ScreenType    | Screenshot
 -------------- | ----------------
-Desktop       | ![Desktop](https://cloud.githubusercontent.com/assets/10734935/7237590/3a49d122-e738-11e4-9134-5c379954859d.png)
-Mobile        | ![Mobile](https://cloud.githubusercontent.com/assets/10734935/7238064/a2879d0c-e73b-11e4-8927-788d7192e4c4.png)
+Desktop       | ![Desktop](https://raw.githubusercontent.com/PlayWithMagic/PlayWithMagic.org/master/doc/images/browseRoutinesDesktop.png)
+Mobile        | ![Mobile](https://raw.githubusercontent.com/PlayWithMagic/PlayWithMagic.org/master/doc/images/browseRoutinesMobile.png)
 
 * View a routine by clicking on the name of that Routine.  
 * Update a Routine, click on the Edit button to the right of the Routine.
@@ -55,8 +55,8 @@ A Set is a series of Routines that have been grouped together to be performed, u
 
 ScreenType    | Screenshot
 -------------- | ----------------
-Desktop       | ![Desktop](https://cloud.githubusercontent.com/assets/10734935/7237676/d3bc3368-e738-11e4-9c40-4e149efce1db.png)
-Mobile        | ![Mobile](https://cloud.githubusercontent.com/assets/10734935/7238065/a2879898-e73b-11e4-91ab-951bd697a3e0.png)
+Desktop       | ![Desktop](https://raw.githubusercontent.com/PlayWithMagic/PlayWithMagic.org/master/doc/images/createSetDesktop.png)
+Mobile        | ![Mobile](https://raw.githubusercontent.com/PlayWithMagic/PlayWithMagic.org/master/doc/images/createSetMobile.png)
 
 To create a new Set:
 
@@ -72,8 +72,8 @@ The Set List can be accessed by clicking on the "Browse Sets" item in the menu b
 
 ScreenType    | Screenshot
 -------------- | ----------------
-Desktop       | ![Desktop](https://cloud.githubusercontent.com/assets/10734935/7237724/148dbb00-e739-11e4-95df-8fe0dbdb98d1.png) 
-Mobile        | ![Mobile](https://cloud.githubusercontent.com/assets/10734935/7238063/a28753f6-e73b-11e4-8ddb-86be1cc86a70.png)
+Desktop       | ![Desktop](https://raw.githubusercontent.com/PlayWithMagic/PlayWithMagic.org/master/doc/images/browseSetsDesktop.png) 
+Mobile        | ![Mobile](https://raw.githubusercontent.com/PlayWithMagic/PlayWithMagic.org/master/doc/images/browsSetsMobile.png)
 
 * View a Set by clicking on the name of that Set.
 * Update a Set by clicking on the Edit button to the right of the Set.
@@ -87,8 +87,8 @@ The Help page may be accessed by clicking on the ? icon in the menu bar (or the 
 
 ScreenType    | Screenshot
 -------------- | ----------------
-Desktop       | ![Desktop](https://cloud.githubusercontent.com/assets/10734935/7237754/4be2b11e-e739-11e4-9eb3-e46c89087b4f.png)
-Mobile        | ![Mobile](https://cloud.githubusercontent.com/assets/10734935/7238066/a29e2f04-e73b-11e4-99a4-db6fd59f789e.png)
+Desktop       | ![Desktop](https://raw.githubusercontent.com/PlayWithMagic/PlayWithMagic.org/master/doc/images/helpPageDesktop.png)
+Mobile        | ![Mobile](https://raw.githubusercontent.com/PlayWithMagic/PlayWithMagic.org/master/doc/images/helpPageMobile.png)
 
 ## About
 
@@ -96,5 +96,5 @@ The about page may be viewed from the home page of the website by clicking the "
 
 ScreenType    | Screenshot
 -------------- | ----------------
-Desktop       | ![Desktop](https://cloud.githubusercontent.com/assets/10734935/7237793/92de698c-e739-11e4-8287-e76b6070fa6f.png)
-Mobile        | ![Mobile](https://cloud.githubusercontent.com/assets/10734935/7238067/a29e967e-e73b-11e4-8c92-935186a97a60.png)
+Desktop       | ![Desktop](https://raw.githubusercontent.com/PlayWithMagic/PlayWithMagic.org/master/doc/images/aboutPageDesktop.png)
+Mobile        | ![Mobile](https://raw.githubusercontent.com/PlayWithMagic/PlayWithMagic.org/master/doc/images/aboutPageMobile.png)
