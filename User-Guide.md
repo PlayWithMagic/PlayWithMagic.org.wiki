@@ -13,7 +13,9 @@ To get started, please go to the homepage URL at [http://www.playwithmagic.org/]
 
 ## Creating Routines
 
-A Routine is a specific Magic Trick or Effect.  
+A Routine is a specific Magic Trick or Effect.
+
+![Routing Creation - Desktop](https://cloud.githubusercontent.com/assets/10734935/7237544/ee66f852-e737-11e4-8dee-8de2ee646ad1.png)  
 
 To add your own Routine:
 
