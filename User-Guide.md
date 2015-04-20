@@ -85,7 +85,10 @@ Mobile        | ![Mobile](https://cloud.githubusercontent.com/assets/10734935/72
 
 The Help page may be accessed by clicking on the ? icon in the menu bar (or the Help item if viewing on Mobile) to view information about how to use the website natively.
 
-![Help - Desktop Screenshot](https://cloud.githubusercontent.com/assets/10734935/7237754/4be2b11e-e739-11e4-9eb3-e46c89087b4f.png)
+ScreenType    | Screenshot
+-------------- | ----------------
+Desktop       | ![Desktop](https://cloud.githubusercontent.com/assets/10734935/7237754/4be2b11e-e739-11e4-9eb3-e46c89087b4f.png)
+Mobile        | ![Mobile](https://cloud.githubusercontent.com/assets/10734935/7238066/a29e2f04-e73b-11e4-99a4-db6fd59f789e.png)
 
 ## About
 
