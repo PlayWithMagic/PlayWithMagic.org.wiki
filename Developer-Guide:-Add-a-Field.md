@@ -1,6 +1,6 @@
-The PlayWithMagic team wants to make it easy for developers to contribute their time and energy into this project.  In the early days of the project, we didn't have time to catalog everything we wanted to.  There are a large number of great features in the Issues database that need attention.  
+The PlayWithMagic team wants to make it easy for developers to contribute their time and energy into this project.  In the early days of the project, we didn't have time to catalog everything we wanted to... and we're certain we didn't think of everything.  Also, there are a number of great features in the Issues database that need attention.  
 
-This tutorial is intended to help contributing developers and brave magicians scratch an itch -- specifically, to add a field into the Routines dataset.  Adding a field can be a complex process.  It requires edits to several source files.  This tutorial will show you how to do it.  
+This tutorial is intended to help contributing developers and brave magicians scratch an itch -- specifically, to add a field into the Routines dataset.  Adding a field can be a complex process.  It requires edits to several source files.  This tutorial shows you how to do it.  
 
 Before getting started, you should read the << XXX >> Wiki page to build up a development environment.
 
@@ -110,6 +110,21 @@ There is another method (it's actually one of the constructors) `RoutineFormData
 ```
 
 ### The database
+Now that we've populated the backing class from a Routine object, it's time to do the reverse... populate a Routine object _from_ the backing class.
 
-Open models/routineDB.java... in a method called addRoutines...
+Open models/routineDB.java... in a method called addRoutines... you'll add a few lines:
+```
+  public static long addRoutines(RoutineFormData routineForm) {
+  ...stuff deleted...
+    routine.setInspiration(routineForm.inspiration);
+    routine.setPlacement(routineForm.placement);
+    routine.setChoices(routineForm.choices);
+```
+
+Later in the class, you'll find another method called initTemplate() where you should add the fields.
+```
+    routine.setInspiration("");
+    routine.setPlacement("");
+    routine.setChoices("");
+```
 
