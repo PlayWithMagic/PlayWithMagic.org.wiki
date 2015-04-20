@@ -53,7 +53,10 @@ Mobile        | ![Mobile](https://cloud.githubusercontent.com/assets/10734935/72
 
 A Set is a series of Routines that have been grouped together to be performed, usually in a specific manner and with a story involved.  This story is known as "patter" in the community.
 
-![Creating Sets - Desktop screenshot](https://cloud.githubusercontent.com/assets/10734935/7237676/d3bc3368-e738-11e4-9c40-4e149efce1db.png)
+ScreenType    | Screenshot
+-------------- | ----------------
+Desktop       | ![Desktop](https://cloud.githubusercontent.com/assets/10734935/7237676/d3bc3368-e738-11e4-9c40-4e149efce1db.png)
+Mobile        | ![Mobile](https://cloud.githubusercontent.com/assets/10734935/7238065/a2879898-e73b-11e4-91ab-951bd697a3e0.png)
 
 To create a new Set:
 
