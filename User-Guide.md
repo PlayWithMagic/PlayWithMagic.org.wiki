@@ -53,7 +53,9 @@ To create a new Set:
 
 ## Browsing Sets
 
-The Set List can be accessed by clicking on the "Browse Sets" item in the menu bar.  Here you can view all submitted Sets that you and other Magicians have created.  
+The Set List can be accessed by clicking on the "Browse Sets" item in the menu bar.  Here you can view all submitted Sets that you and other Magicians have created. 
+
+![Browsing Sets - Desktop Screenshot](https://cloud.githubusercontent.com/assets/10734935/7237724/148dbb00-e739-11e4-95df-8fe0dbdb98d1.png) 
 
 * View a Set by clicking on the name of that Set.
 * Update a Set by clicking on the Edit button to the right of the Set.
