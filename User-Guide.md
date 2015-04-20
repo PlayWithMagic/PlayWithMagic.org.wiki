@@ -38,7 +38,10 @@ To add your own Routine:
 
 The Routine List can be accessed by clicking the "Browse Routines" item in the menu bar.  Here you can view all submitted Routines that you and other Magicians have created.  
 
-![Browsing Routines - Desktop](https://cloud.githubusercontent.com/assets/10734935/7237590/3a49d122-e738-11e4-9134-5c379954859d.png)
+ScreenType    | Screenshot
+-------------- | ----------------
+Desktop       | ![Desktop](https://cloud.githubusercontent.com/assets/10734935/7237590/3a49d122-e738-11e4-9134-5c379954859d.png)
+Mobile        | ![Mobile](https://cloud.githubusercontent.com/assets/10734935/7238064/a2879d0c-e73b-11e4-8927-788d7192e4c4.png)
 
 * View a routine by clicking on the name of that Routine.  
 * Update a Routine, click on the Edit button to the right of the Routine.
