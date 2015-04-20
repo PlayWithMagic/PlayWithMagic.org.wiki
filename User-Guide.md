@@ -2,8 +2,8 @@
 
 ScreenType    | Screenshot
 -------------- | ----------------
-Desktop       | ![Desktop](https://cloud.githubusercontent.com/assets/10734935/7237472/5d10cb26-e737-11e4-9ba9-fde73b4e8672.png)
-Mobile        | ![Mobile](https://cloud.githubusercontent.com/assets/10734935/7238062/a286e0d8-e73b-11e4-811d-ef339d4fd408.png)
+Desktop       | ![Desktop](https://raw.githubusercontent.com/PlayWithMagic/PlayWithMagic.org/master/doc/images/homePageDesktop.png)
+Mobile        | ![Mobile](https://raw.githubusercontent.com/PlayWithMagic/PlayWithMagic.org/master/doc/images/homePageMobile.png)
 
 ## Account Creation
 
