@@ -70,3 +70,5 @@ The Help page may be accessed by clicking on the ? icon in the menu bar (or the 
 ![Help - Desktop Screenshot](https://cloud.githubusercontent.com/assets/10734935/7237754/4be2b11e-e739-11e4-9eb3-e46c89087b4f.png)
 
 The about page may be viewed from the home page of the website by clicking the "About Play With Magic" link located in the footer.  This page lists info about how the site was developed, who contributed, and attribution for images used throughout the website.
+
+![About - Desktop Screenshot](https://cloud.githubusercontent.com/assets/10734935/7237793/92de698c-e739-11e4-8287-e76b6070fa6f.png)
