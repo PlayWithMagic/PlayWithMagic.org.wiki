@@ -9,7 +9,10 @@ Mobile        | ![Mobile](https://cloud.githubusercontent.com/assets/10734935/72
 
 To get started, please go to the homepage URL at [http://www.playwithmagic.org/](http://www.playwithmagic.org).
 
-![Account Creation - Desktop](https://cloud.githubusercontent.com/assets/10734935/7237511/a88591cc-e737-11e4-8c01-f4261af2c4c9.png)
+ScreenType    | Screenshot
+-------------- | ----------------
+Desktop       | ![Desktop](https://cloud.githubusercontent.com/assets/10734935/7237511/a88591cc-e737-11e4-8c01-f4261af2c4c9.png)
+Mobile        | ![Mobile](https://cloud.githubusercontent.com/assets/10734935/7238060/a285f358-e73b-11e4-8089-3c46b09d6c6c.png)
 
 1. Create an account by clicking on the "Join the Community Today!" button directly underneath the main search bar.
 2. Follow the on-screen instructions to fill out your account details.  Note that you only need to fill out the Required items to start--you may add the remainder and update them at a later time!
