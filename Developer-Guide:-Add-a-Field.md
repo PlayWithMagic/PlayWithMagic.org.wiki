@@ -128,3 +128,58 @@ Later in the class, you'll find another method called initTemplate() where you s
     routine.setChoices("");
 ```
 
+### Checkpoint
+Now is a good time to:
+  * Save your work
+  * Run Checkstyle
+  * Run your unit tests `activator test`
+  * Commit your work to GitHub
+
+### Finally:  Web Pages
+Every field will be different, but in this case there are two web pages that should contain these fields:
+  * EditRoutine.scala.html
+  * ViewRoutine.scala.html
+
+We will start with the EditRoutine.scala.html and add the following fields:
+```
+          <div class="panel panel-default">
+            <div class="panel-heading">
+              <h3 class="panel-title">Design</h3>
+            </div>
+            <div class="panel-body">
+              @textarea(routineForm("inspiration"),
+                rows = "3",
+                label = "Inspiration",
+                placeholder = "What is the inspiration for this routine?",
+                help = "")
+
+              @textarea(routineForm("placement"),
+                rows = "3",
+                label = "Placement",
+                placeholder = "What routines would you put before or after this?",
+                help = "")
+
+              @textarea(routineForm("choices"),
+                rows = "3",
+                label = "Choices",
+                placeholder = "Why did you make some of the choices you made in the design of this routine?",
+                help = "")
+            </div>
+          </div>
+```
+After adding the fields, fire up the application with `activator run`, browse to http:\\localhost:9000 and perform the operation through the front-end.  Do some testing to make sure the data you input gets saved into the model and is available to edit.  Also make sure the edits work right.
+
+Add the fields to ViewRoutine.scala.html
+```
+        <h3>Inspiration</h3>
+        <p>@routine.getInspiration</p>
+
+        <h3>Placement</h3>
+        <p>@routine.getPlacement</p>
+
+        <h3>Choices</h3>
+        <p>@routine.getChoices</p>
+```
+...and then test this.
+
+
