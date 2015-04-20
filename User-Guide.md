@@ -73,7 +73,7 @@ The Set List can be accessed by clicking on the "Browse Sets" item in the menu b
 ScreenType    | Screenshot
 -------------- | ----------------
 Desktop       | ![Desktop](https://raw.githubusercontent.com/PlayWithMagic/PlayWithMagic.org/master/doc/images/browseSetsDesktop.png) 
-Mobile        | ![Mobile](https://raw.githubusercontent.com/PlayWithMagic/PlayWithMagic.org/master/doc/images/browsSetsMobile.png)
+Mobile        | ![Mobile](https://raw.githubusercontent.com/PlayWithMagic/PlayWithMagic.org/master/doc/images/browseSetsMobile.png)
 
 * View a Set by clicking on the name of that Set.
 * Update a Set by clicking on the Edit button to the right of the Set.
