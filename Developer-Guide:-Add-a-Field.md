@@ -7,7 +7,7 @@ Before getting started, you should read the [Developer Guide Wiki](https://githu
 ### Starting Point
 You need to find the 'head' of the GitHub development tree.  The head is usually going to be the right-most branch in the Graphs/Network page.  
 
-<< Image of tree >>
+![Image of tree](https://github.com/PlayWithMagic/PlayWithMagic.org/raw/Milestone-2/doc/images/GitHub_Graphs_Network.png)
 
 You'll note from the image that the current head is Milestone-2.  The head branch will continuously change.  The most surefire way to find it is to ask a current developer.  Why isn't the head `gh-pages`?  It's because `gh-pages` is the branch reserved for the Project Webpage.  You won't find any actual application source code in that branch.
 
@@ -23,7 +23,7 @@ Let's get started:
 git branch newRoutineFields
 git checkout newRoutineFields
     ```
-<< Picture >>
+![Image of branch](https://github.com/PlayWithMagic/PlayWithMagic.org/raw/Milestone-2/doc/images/GitHub_New_Branch.png)
 
   3. Start with a clean slate.  From the command line, in the PlayWithMagic root directory:
 
@@ -35,7 +35,7 @@ git checkout newRoutineFields
 
   5. Check the code style
 
-<< Picture >>
+![Checkstyle](https://github.com/PlayWithMagic/PlayWithMagic.org/raw/Milestone-2/doc/images/Checkstyle.png)
 
 ### The Design
 For this tutorial, we'll be implementing issue [#86 "Routine Design Thoughts"](https://github.com/PlayWithMagic/PlayWithMagic.org/issues/86).  
@@ -199,7 +199,7 @@ After you've made your changes and everything is working great it's time to clos
     - Any test/debugging code you accidentally left in
     - Verify the changes are your intended changes
   * When you commit the change, try to add the issue number.  For example:
-<< Picture >>
+![Commit](https://github.com/PlayWithMagic/PlayWithMagic.org/raw/Milestone-2/doc/images/GitHub_Commit.png)
 
 ### Deployment
 Deploying the new change to Heroku is outside the scope of this tutorial.
