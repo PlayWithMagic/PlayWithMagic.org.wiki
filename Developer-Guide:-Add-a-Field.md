@@ -1,17 +1,17 @@
-The PlayWithMagic team wants to make it easy for developers to contribute their time and energy into this project.  In the early days of the project, we didn't have time to catalog everything we wanted to... and we're certain we didn't think of everything.  Also, there are a number of great features in the Issues database that need attention.  
+The PlayWithMagic team wants to make it easy for developers to contribute their time and energy to the project.  When we started out, we didn't have time to catalog everything we wanted to... and we're certain we didn't think of everything. There are also a number of great features in the Issues database that need attention.  
 
-This tutorial is intended to help contributing developers and brave magicians scratch an itch -- specifically, to add a field into the Routines dataset.  Adding a field can be a complex process.  It requires edits to several source files.  This tutorial shows you how to do it.  
+This tutorial is intended to help contributing developers and brave magicians scratch an itch — specifically, add a field into the Routines dataset.  Adding a field requires edits to several source files.  This tutorial shows you how to do it.
 
-Before getting started, you should read the << XXX >> Wiki page to build up a development environment.
+Before getting started, you should read the [Developer Guide Wiki](https://github.com/PlayWithMagic/PlayWithMagic.org/wiki/Developer-Guide) to build up a development environment.
 
 ### Starting Point
-You need to find the 'head' of the development tree.  The head is usually going to be the right-most branch in the Graphs/Network page.  
+You need to find the 'head' of the GitHub development tree.  The head is usually going to be the right-most branch in the Graphs/Network page.  
 
 << Image of tree >>
 
-You'll note from the image that the current head is Milestone-2.  The head branch will likely be constantly changing, so the most surefire way to find it, however, is to ask one of the current developers.  Why isn't the head gh-pages?  It's because gh-pages is the branch reserved for the Project Webpage.  You won't find any actual application source code in that branch.
+You'll note from the image that the current head is Milestone-2.  The head branch will continuously change.  The most surefire way to find it is to ask a current developer.  Why isn't the head `gh-pages`?  It's because `gh-pages` is the branch reserved for the Project Webpage.  You won't find any actual application source code in that branch.
 
-Once you've found the current head, you should create your own private development branch.  This allows you to commit your work into GitHub periodically (for backups, as a save point, etc.) without breaking the mainline branch.  When you're done, and everything is tested, you can merge the branch into the mainline.
+Once you've found the current head, you should create your own private development branch.  This allows you to commit your work into GitHub periodically (for backups, as a save point, etc.) without breaking the mainline branch.  When you're done and everything is tested, merge your branch into the mainline.
 
 Let's get started:
   1. Switch to the head branch.
@@ -20,8 +20,8 @@ Let's get started:
 
   2. Create your development branch.
 ```
-     git branch routineViewingAngles
-     git checkout routineViewingAngles
+git branch routineViewingAngles
+git checkout routineViewingAngles
 ```
 << Picture >>
 
@@ -244,4 +244,3 @@ app/views/EditRoutine.scala.java      | Add new fields to the Edit page.
 app/views/ViewRoutine.scala.java      | Add new fields to the View page.
 test/tests/pages/EditRoutinePage.java | Add new fields to the test scaffolding.
 test/tests/BasicRoutineTests.java     | 
-
