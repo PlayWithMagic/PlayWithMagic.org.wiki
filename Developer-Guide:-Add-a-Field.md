@@ -19,62 +19,63 @@ Let's get started:
      `git checkout Milestone-2`
 
   2. Create your development branch.
-```
-git branch routineViewingAngles
-git checkout routineViewingAngles
-```
+    ```
+git branch newRoutineFields
+git checkout newRoutineFields
+    ```
 << Picture >>
 
-  3. Start with a clean slate
+  3. Start with a clean slate.  From the command line, in the PlayWithMagic root directory:
 
-    `activator clean`
+    `$ activator clean`
 
   4. Test the state of the software
 
-    `activator test`
+    `$ activator test`
 
   5. Check the code style
 
 << Picture >>
 
 ### The Design
-For this tutorial, we'll be implementing issue #82 "Routine Viewing Angles".  << Add link >>  
+For this tutorial, we'll be implementing issue [#86 "Routine Design Thoughts"](https://github.com/PlayWithMagic/PlayWithMagic.org/issues/86).  
 
 It's best practice to document as much of the design intent in GitHub's Issue Tracker.
 
-At a high level, we are going to get into three areas:
-  * Add a field to the model (that's used to store the data)
-  * Add a field to the view (that's used to show the data to users on web pages)
+To implement this change, you will get into three areas:
+  * Add a field to the model (stores data in the database)
+  * Add a field to the view (used to display and edit data on web pages)
   * Add a field to tests
 
 ### The Model
-Open models/Routine.java and add three private Strings:
-`private String inspiration;        /* What was the inspiration for this routine. */
-private String placement;          /* What routines would you put next to this. */
-private String choices;            /* Why did you make some of the choices you made in the design of this routine. */`
-
-Next, add Getters and Setters for each new field.  Here's a sample:
+Open models/Routine.java and add a private String:
 ```
-  /**
-   * Get the inspiration field for the routine.
-   * 
-   * @return The inspiration field for the routine.
-   */
-  public String getInspiration() {
-    return inspiration;
-  }
-
-  /**
-   * Set the inspiration field for the routine.
-   * 
-   * @param inspiration the inspiration field for the routine.
-   */
-  public void setInspiration(String inspiration) {
-    this.inspiration = inspiration;
-  }
+private String inspiration;        /* What was the inspiration for this routine. */
+*/
 ```
 
-When you're done, run Checkstyle on the file to make sure everything's up-to-date.
+Next, add a Getter and Setter for each new field.  Here's a sample:
+```
+/**
+ * Get the inspiration field for the routine.
+ * 
+ * @return The inspiration field for the routine.
+ */
+public String getInspiration() {
+  return inspiration;
+}
+
+/**
+ * Set the inspiration field for the routine.
+ * 
+ * @param inspiration the inspiration field for the routine.
+ */
+public void setInspiration(String inspiration) {
+  this.inspiration = inspiration;
+}
+```
+
+When you're done, run Checkstyle on the file to make sure everything's good.
 
 
 ### The HTML Form Backing Class
