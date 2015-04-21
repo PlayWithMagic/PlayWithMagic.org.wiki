@@ -213,3 +213,35 @@ and
     routine2.setPlacement("Test Placement 02");
     routine2.setChoices("Test Choices 02");
 ```
+
+... and re-test the application
+```
+activator test
+```
+
+### Wrapping up
+After you've made your changes and everything is working great it's time to close out the issue.  Every new feature is different, but some things to consider are:
+  * There's a perpetual label in the Issues database.  Use these as a development/deployment checklist.
+  * Update any documentation on the website that may have been affected by this new feature.
+  * Before committing the change, review the differences and look for:
+    - Any test/debugging code you accidentally left in
+    - Verify the changes are your intended changes
+  * When you commit the change, try to add the issue number.  For example:
+<< Picture >>
+
+### Deployment
+Deploying the new change to Heroku is outside the scope of this tutorial.
+
+Thank you for reading this tutorial.  We hope you found it helpful.  We're looking forward to seeing what gets added in the future.
+
+### Summary
+File                                  |Change
+======================================|============================
+app/models/Routine.java               | Add new private fields to the model.  Add getters and setters. 
+app/views/RoutineFormData.java        | Add new public fields to the HTML form backing class.  Set backing class.
+app/models/RoutineDB.java             | Populate Routine from backing class.
+app/views/EditRoutine.scala.java      | Add new fields to the Edit page.
+app/views/ViewRoutine.scala.java      | Add new fields to the View page.
+test/tests/pages/EditRoutinePage.java | Add new fields to the test scaffolding.
+test/tests/BasicRoutineTests.java     | 
+
