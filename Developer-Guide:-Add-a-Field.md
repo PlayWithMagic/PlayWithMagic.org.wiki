@@ -114,13 +114,13 @@ Now that we've populated the backing class from a Routine object, it's time to d
 Open `app/models/RoutineDB.java`... in a method called `addRoutines` you'll add this:
 ```
 public static long addRoutines(RoutineFormData routineForm) {
-...stuff deleted...
+  ...stuff deleted...
   routine.setInspiration(routineForm.inspiration);
 ```
 
 Later in the class, you'll find another method called `initTemplate()` and you should add the field.
 ```
-    routine.setInspiration("");
+routine.setInspiration("");
 ```
 
 ### Checkpoint
@@ -164,45 +164,38 @@ Next, add field to `ViewRoutine.scala.html`
 ### Update the Unit Tests
 It's great that you've added the new fields.  Although it's fully functional, you're not done yet.  You need to update a unit test to make sure future developers don't break your new code.
 
-Unit tests have something similar to a backing class.  The tests have 'scaffolding' that puts data into HTML fields.
+Unit tests have something similar to a backing class.  The tests have 'scaffolding' that puts data into HTML fields and makes sure the data gets saved.
 
-In test/tests/pages/EditRoutinePage.java, edit a method called `submitForm`:
+In `test/tests/pages/EditRoutinePage.java`, edit a method called `submitForm`:
 ```
-    fill("#inspiration").with(routine.getInspiration());
-    fill("#placement").with(routine.getPlacement());
-    fill("#choices").with(routine.getChoices());
+fill("#inspiration").with(routine.getInspiration());
 ```
 ...and another method called `testContents`:
 ```
-    assertThat(browser.pageSource()).contains(routine.getInspiration());
-    assertThat(browser.pageSource()).contains(routine.getPlacement());
-    assertThat(browser.pageSource()).contains(routine.getChoices());
+assertThat(browser.pageSource()).contains(routine.getInspiration());
 ```
 
-With the scaffolding in place, it's time to perform the tests.
-In test/tests/BasicRoutineTests.java, find the constructor called BasicRoutineTests
+With the scaffolding in place, it's time to perform the tests.  In `test/tests/BasicRoutineTests.java`, find the constructor called BasicRoutineTests:
 ```
     routine1.setInspiration("Test Inspiration");
-    routine1.setPlacement("Test Placement");
-    routine1.setChoices("Test Choices");
 ```
 and
 ```
     routine2.setInspiration("Test Inspiration 02");
-    routine2.setPlacement("Test Placement 02");
-    routine2.setChoices("Test Choices 02");
 ```
 
-... and re-test the application
+`routine1` contains the Routine's data when its originally added to the application.  `routine2` contains data that the Routine gets changed to.
+
+Re-test the application
 ```
-activator test
+$ activator test
 ```
 
 ### Wrapping up
 After you've made your changes and everything is working great it's time to close out the issue.  Every new feature is different, but some things to consider are:
-  * There's a perpetual label in the Issues database.  Use these as a development/deployment checklist.
+  * There's a label in the Issues database called `Perpetual`.  Use it as a development/deployment checklist.
   * Update any documentation on the website that may have been affected by this new feature.
-  * Before committing the change, review the differences and look for:
+  * Before committing the change, review the changes in the source code and look for:
     - Any test/debugging code you accidentally left in
     - Verify the changes are your intended changes
   * When you commit the change, try to add the issue number.  For example:
@@ -222,4 +215,4 @@ app/models/RoutineDB.java             | Populate Routine from backing class.
 app/views/EditRoutine.scala.java      | Add new fields to the Edit page.
 app/views/ViewRoutine.scala.java      | Add new fields to the View page.
 test/tests/pages/EditRoutinePage.java | Add new fields to the test scaffolding.
-test/tests/BasicRoutineTests.java     | 
+test/tests/BasicRoutineTests.java     | Blob
