@@ -177,11 +177,11 @@ assertThat(browser.pageSource()).contains(routine.getInspiration());
 
 With the scaffolding in place, it's time to perform the tests.  In `test/tests/BasicRoutineTests.java`, find the constructor called BasicRoutineTests:
 ```
-    routine1.setInspiration("Test Inspiration");
+routine1.setInspiration("Test Inspiration");
 ```
 and
 ```
-    routine2.setInspiration("Test Inspiration 02");
+routine2.setInspiration("Test Inspiration 02");
 ```
 
 `routine1` contains the Routine's data when its originally added to the application.  `routine2` contains data that the Routine gets changed to.
@@ -207,12 +207,12 @@ Deploying the new change to Heroku is outside the scope of this tutorial.
 Thank you for reading this tutorial.  We hope you found it helpful.  We're looking forward to seeing what gets added in the future.
 
 ### Summary
-File                                  |Change
-======================================|============================
-app/models/Routine.java               | Add new private fields to the model.  Add getters and setters. 
-app/views/RoutineFormData.java        | Add new public fields to the HTML form backing class.  Set backing class.
-app/models/RoutineDB.java             | Populate Routine from backing class.
-app/views/EditRoutine.scala.java      | Add new fields to the Edit page.
-app/views/ViewRoutine.scala.java      | Add new fields to the View page.
-test/tests/pages/EditRoutinePage.java | Add new fields to the test scaffolding.
-test/tests/BasicRoutineTests.java     | Blob
+File                                      |Change
+------------------------------------------|---------------------------------------------------------------
+`app/models/Routine.java`                 | Add private field to the model.  Add getters and setters. 
+`app/views/formdata/RoutineFormData.java` | Add public field to the HTML form backing class.  Add validation.  Populate backing class from Routine.
+`app/models/RoutineDB.java`               | Populate Routine from backing class.  Mixup an initial data template.
+`app/views/EditRoutine.scala.java`        | Add field to the Edit page.
+`app/views/ViewRoutine.scala.java`        | Add field to the View page.
+`test/tests/pages/EditRoutinePage.java`   | Add field to the test scaffolding.
+`test/tests/BasicRoutineTests.java`       | Add test data for the new field.
