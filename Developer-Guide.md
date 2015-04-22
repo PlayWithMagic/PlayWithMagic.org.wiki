@@ -6,10 +6,25 @@ The team selected a flat look-and-feel for the application as opposed to a skeuo
 ###Installing Your Own Version
 If you want to install this open source application on your own servers, here's how you'd go about it:
 
-1. Install the Development Environment
-2. Bringup the Database
-3. Start the Play Runtime
-TODO:  Add more details
+* Install the Development Environment
+* Pull the source from GitHub
+```
+$ mkdir PlayWithMagic
+$ cd PlayWithMagic
+$ git init
+$ git pull https://github.com/PlayWithMagic/PlayWithMagic.org
+```
+* Test the application
+```
+$ activator clean
+$ activator test
+```
+* Start the Play Runtime
+```
+$ activator run
+```
+and point your browser toward `http://localhost:9000`... to see the home page.
+
 
 ###Development Environment
 
