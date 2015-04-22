@@ -7,7 +7,7 @@ Before getting started, you should read the [Developer Guide Wiki](https://githu
 ### Starting Point
 You need to find the 'head' of the GitHub development tree.  The head is usually going to be the right-most branch in the Graphs/Network page.  
 
-![Image of tree]https://github.com/PlayWithMagic/PlayWithMagic.org/raw/master/doc/images/GitHub_Graphs_Network.png)
+![Image of tree](https://github.com/PlayWithMagic/PlayWithMagic.org/raw/master/doc/images/GitHub_Graphs_Network.png)
 
 You'll note from the image that the current head is Milestone-2.  The head branch will continuously change.  The most surefire way to find it is to ask a current developer.  Why isn't the head `gh-pages`?  It's because `gh-pages` is the branch reserved for the Project Webpage.  You won't find any actual application source code in that branch.
 
