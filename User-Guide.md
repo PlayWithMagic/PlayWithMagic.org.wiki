@@ -2,20 +2,20 @@
 
 ScreenType    | Screenshot
 -------------- | ----------------
-Desktop       | ![Desktop](https://raw.githubusercontent.com/PlayWithMagic/PlayWithMagic.org/master/doc/images/Desktop_home.png)
+Desktop       | ![Desktop](https://raw.githubusercontent.com/PlayWithMagic/PlayWithMagic.org/master/doc/images/homePageDesktop.png)
 Mobile        | ![Mobile](https://raw.githubusercontent.com/PlayWithMagic/PlayWithMagic.org/master/doc/images/homePageMobile.png)
 
 ## Account Creation
 
-To get started, please go to the homepage URL at [http://www.playwithmagic.org/](http://www.playwithmagic.org).
+To get started, go to the homepage URL at [http://www.playwithmagic.org/](http://www.playwithmagic.org).
 
 ScreenType    | Screenshot
 -------------- | ----------------
 Desktop       | ![Desktop](https://raw.githubusercontent.com/PlayWithMagic/PlayWithMagic.org/master/doc/images/createUserDesktop.png)
 Mobile        | ![Mobile](https://raw.githubusercontent.com/PlayWithMagic/PlayWithMagic.org/master/doc/images/createUserMobile.png)
 
-1. Create an account by clicking on the "Join the Community Today!" button directly underneath the main search bar.
-2. Follow the on-screen instructions to fill out your account details.  Note that you only need to fill out the Required items to start--you may add the remainder and update them at a later time!
+1. Create an account by clicking on the "Join the Community Today!" button.
+2. Follow the on-screen instructions to fill out your account details.  Note that you only need to fill out the Required items to start - you may add the remainder and update them at a later time!
 
 ## Creating Routines
 
@@ -28,7 +28,7 @@ Mobile        | ![Mobile](https://raw.githubusercontent.com/PlayWithMagic/PlayWi
 
 To add your own Routine:
 
-1. Click on the "Logged in Username" menu in the upper right hand corner and click "Create Routine".
+1. Click on the "Create..." menu in the upper right hand corner and click "Create Routine".
 2. Fill in all of the applicable details about your Routine, and be sure to be thorough!  Other magicians will also be reading your posted Routine, and may want to learn how to do the Routine that you're posting.
 3. If you wish, you may also add Materials to a Routine.  Make sure that you've filled in the Name, Description, and the Duration for the Routine, then click on the "Add Material" button at the top of the Materials list.
 4. Fill in the Material information, then click the Add button to save it.  You may repeat this for each Material that your Routine requires.
@@ -60,7 +60,7 @@ Mobile        | ![Mobile](https://raw.githubusercontent.com/PlayWithMagic/PlayWi
 
 To create a new Set:
 
-1. Click on "Logged in Username" in the menu bar and select "Build Set."  
+1. Click on "Create..." in the menu bar and select "Create Set."  
 2. Give your Set a name and a description.
 3. Select the Routines that you would like to be in the Set; note that you must select at least one Routine.
 4. Select the applicable Routines.
@@ -92,7 +92,7 @@ Mobile        | ![Mobile](https://raw.githubusercontent.com/PlayWithMagic/PlayWi
 
 ## About
 
-The about page may be viewed from the home page of the website by clicking the "About Play With Magic" link located in the footer.  This page lists info about how the site was developed, who contributed, and attribution for images used throughout the website.
+The about page may be viewed from the home page of the website by clicking the "About Play with Magic" link located in the footer.  This page lists information about how the site was developed, who contributed, and attribution for images used throughout the website.
 
 ScreenType    | Screenshot
 -------------- | ----------------
