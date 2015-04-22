@@ -1,4 +1,4 @@
-Current Datamodel
+Datamodel Discussion for Milestone 3
 
 ![Datamodel](https://github.com/PlayWithMagic/PlayWithMagic/raw/master/database/datamodel.png)
 
