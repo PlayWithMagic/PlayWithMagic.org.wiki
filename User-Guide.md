@@ -2,7 +2,7 @@
 
 ScreenType    | Screenshot
 -------------- | ----------------
-Desktop       | ![Desktop](https://raw.githubusercontent.com/PlayWithMagic/PlayWithMagic.org/master/doc/images/homePageDesktop.png)
+Desktop       | ![Desktop](https://raw.githubusercontent.com/PlayWithMagic/PlayWithMagic.org/master/doc/images/Desktop_home.png)
 Mobile        | ![Mobile](https://raw.githubusercontent.com/PlayWithMagic/PlayWithMagic.org/master/doc/images/homePageMobile.png)
 
 ## Account Creation
