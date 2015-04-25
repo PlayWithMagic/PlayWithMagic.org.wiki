@@ -67,16 +67,42 @@ Be sure the path is correct in Preferences > Tools > File Watchers > LESS > Prog
 
 ### Install the Postgres database
 PlayWithMagic runs on Postgres.  To get started, you'll need to
-1. Install Postgres here.
-2. Create the database
+
+* Install Postgres from [http://www.postgresql.org/download/](http://www.postgresql.org/download/).
+
+[Links to detailed installation guides can be found here.](https://wiki.postgresql.org/wiki/Detailed_installation_guides)
+
+* Create the database
 ````
+$ psql postgres postgres
 # create database PlayWithMagic;
 CREATE DATABASE
 ````
-3. Ensure you can run `psql PlayWithMagic` from the command line
 
-You will likely need to modify the pg_hba.conf file.
+* Ensure you can run `psql PlayWithMagic` from the command line on your localhost without entering a password.
 
+You will likely need to modify your `pg_hba.conf` file to have the following line:
+````
+# TYPE    DATABASE        USER   ADDRESS   METHOD
+  local   PlayWithMagic   all              trust
+````
+
+After modifying the `pg_hba.conf`, you may need to restart the Postgres Server with this command:
+````
+sudo su - postgres    # Login as the postgres user
+export PGDATA=/Library/PostgreSQL/9.4/data
+/Library/PostgreSQL/9.4/bin/pg_ctl reload
+exit
+````
+
+At this point, you should be able to access the PlayWithMagic database from the command line without requiring a password:
+````
+$ psql PlayWithMagic
+psql (9.4.1)
+Type "help" for help.
+
+PlayWithMagic=#
+````
 
 ### Code Conventions
 The project's coding style is derived from [The Elements of Java Style](http://www.amazon.com/Elements-Java-Style-Reference-Library/dp/0521777682).
