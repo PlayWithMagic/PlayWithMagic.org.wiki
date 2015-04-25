@@ -65,6 +65,19 @@ Instructions for setup in IntelliJ are at [www.jetbrains.com/idea/help/transpili
 
 Be sure the path is correct in Preferences > Tools > File Watchers > LESS > Program.  The less compiler (`lessc`) may need to be changed to `/usr/local/bin/lessc`.
 
+### Install the Postgres database
+PlayWithMagic runs on Postgres.  To get started, you'll need to
+1. Install Postgres here.
+2. Create the database
+````
+# create database PlayWithMagic;
+CREATE DATABASE
+````
+3. Ensure you can run `psql PlayWithMagic` from the command line
+
+You will likely need to modify the pg_hba.conf file.
+
+
 ### Code Conventions
 The project's coding style is derived from [The Elements of Java Style](http://www.amazon.com/Elements-Java-Style-Reference-Library/dp/0521777682).
 
