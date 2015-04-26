@@ -54,7 +54,9 @@ To install LESS, you'll need to have Node.js installed.
   + Installing node:  [github.com/joyent/node/wiki/Installing-Node.js-via-package-manager](https://github.com/joyent/node/wiki/Installing-Node.js-via-package-manager)
 
 Install less: 
-> npm install -g less
+````
+npm install -g less
+````
 Full instructions are at the [lesscss.org](http://lesscss.org) website.  
 
 Install the File Watchers IntelliJ plugin:
@@ -90,10 +92,10 @@ host      PlayWithMagic   all    127.0.0.1/32   trust
 
 After modifying the `pg_hba.conf`, you may need to restart the Postgres Server with this command:
 ````
-sudo su - postgres    # Login as the postgres user
-export PGDATA=/Library/PostgreSQL/9.4/data
-/Library/PostgreSQL/9.4/bin/pg_ctl reload
-exit
+$ sudo su - postgres    # Login as the postgres user
+$ export PGDATA=/Library/PostgreSQL/9.4/data
+$ /Library/PostgreSQL/9.4/bin/pg_ctl reload
+$ exit
 ````
 
 At this point, you should be able to access the PlayWithMagic database from the command line without requiring a password:
