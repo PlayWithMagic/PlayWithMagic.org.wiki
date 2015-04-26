@@ -22,8 +22,8 @@ $ activator run
 
 
 ###Installing PostgreSQL Database
-<< Note: This is a bit torn up now as I'm testing w/ Windows and testing this process >>
-PlayWithMagic runs on Postgres.  To get started, you'll need to
+PlayWithMagic runs on Postgres.
+
 #### A few notes about PostgreSQL
 * Postgres commands are generally case insensitive.  For example, the command:
 ````
@@ -31,8 +31,6 @@ CREATE DATABASE Blob;
 ````
 Will create a database named `blob` all lowercase.
 * The `psql` command takes `database` and `username` as its first and second parameters.
-* `psql`'s default `username` is the username you are using from your operating system.  If it's `Mark` (case
-sensitive) then you may need to create a case sensitive username.
 
 #### Installing Postgres
 * Install Postgres from [http://www.postgresql.org/download/](http://www.postgresql.org/download/).
@@ -41,7 +39,6 @@ sensitive) then you may need to create a case sensitive username.
     - Take note of the installation directory and the data directory
     - Take note of the database password.  This is the password assigned to the 'postgres' user.
     - Take note of the listening port (5432 is the default).
-    - From the shell, take note of your operating system's username.  On unix/mac, use the command `id`.  In Windows, use the command `echo %username%`.
 
 * In the Postgres home directory, you'll find a `pg_env.bat` or `pg_env.sh` file that will configure your environment for running Postgres commands.
 
@@ -53,45 +50,30 @@ Password for user postgres:
 postgres=# 
 ````
 
-* Create a Postgres user
-````
-postgres=# CREATE USER "Mark" WITH SUPERUSER PASSWORD 'changeme';
-CREATE ROLE
-postgres=# \du
-                             List of roles
- Role name |                   Attributes                   | Member of
------------+------------------------------------------------+-----------
- Mark      | Superuser                                      | {}
- postgres  | Superuser, Create role, Create DB, Replication | {}
-
-postgres=# \q
-$
-````
-
 * Create the PlayWithMagic database
-    - Note: `psql` correctly got the username `Mark` from the operating system
     - Note: The PlayWithMagic database is all lowercase in Postgres.  This avoids constant quoting and 
-should generally make things easier.
+should make things easier.
     - Note: If the database is already created, you can drop it first with `DROP DATABASE playwithmagic;`.  Be sure you know what you're doing first!
 ````
-$ psql postgres Mark
-Password for user Mark:
+$ psql postgres postgres
+Password for user postgres:
 postgres=# \conninfo
-You are connected to database "postgres" as user "Mark" on host "localhost" at port "5432".
+You are connected to database "postgres" as user "postgres" on host "localhost" at port "5432".
 postgres=# CREATE DATABASE playwithmagic;
 CREATE DATABASE
 postgres=# \l
                                                    List of databases
      Name      |  Owner   | Encoding |          Collate           |           Ctype            |   Access privileges
 ---------------+----------+----------+----------------------------+----------------------------+-----------------------
- playwithmagic | Mark     | UTF8     | English_United States.1252 | English_United States.1252 |
+ playwithmagic | postgres | UTF8     | English_United States.1252 | English_United States.1252 |
  postgres      | postgres | UTF8     | English_United States.1252 | English_United States.1252 |
 (2 rows)
 postgres=# \q
 $
 ````
 
-* Configure security to run `psql PlayWithMagic` from the command line from localhost without entering a password.
+* Configure security to run `psql PlayWithMagic` from the command line on localhost without entering a password.
+    - This isn't as insecure as it sounds... You can only login this way from localhost.  Remote logins would still require a password.
 
 Modify `$POSTGRES_HOME\pg_hba.conf` file to include the following line:
 Mac/Linux
@@ -125,24 +107,16 @@ or on Windows ('as Administrator')
 
 At this point, you should be able to access the PlayWithMagic database from the command line without requiring a password:
 ````
-$ psql PlayWithMagic
+$ psql playwithmagic
 psql (9.4.1)
 Type "help" for help.
 
-PlayWithMagic=#
+playwithmagic=#
 ````
 
 
-
-
 ###Development Environment
-Who wants to just run PlayWithMagic... Developing against it is the way to go.
-
-* Test the application
-```
-$ activator clean
-$ activator test
-```
+We think it's great that you're running PlayWithMagic.  Why stop there?  Got an itch to scratch?  Setup a development environment and have a go at it.
 
 #### Install the IntelliJ Integrated Development Environment (IDE)
   + You can download the IntelliJ IDE from [jetbrains.com/idea/download/](https://www.jetbrains.com/idea/download/)
@@ -182,6 +156,15 @@ From IntelliJ, go to Preferences > Plugins to search for File Watchers.  This wi
 Instructions for setup in IntelliJ are at [www.jetbrains.com/idea/help/transpiling-sass-less-and-scss-to-css.html](www.jetbrains.com/idea/help/transpiling-sass-less-and-scss-to-css.html).
 
 Be sure the path is correct in Preferences > Tools > File Watchers > LESS > Program.  The less compiler (`lessc`) may need to be changed to `/usr/local/bin/lessc`.
+
+### Testing
+
+* Test the application
+```
+$ activator clean
+$ activator test
+```
+
 
 ### Install the Postgres database
 ### Code Conventions
