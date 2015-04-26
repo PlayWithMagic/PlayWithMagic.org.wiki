@@ -1,23 +1,15 @@
-###Design Decisions
-As a team, we opted for a top navigation bar (over side navigation) because we felt that having the left-side real-estate would be better used for page content.
-
-The team selected a flat look-and-feel for the application as opposed to a skeuomorphic design. 
-
-###Installing Your Own Version
+###Running your own PlayWithMagic
 If you want to install this open source application on your own servers, here's how you'd go about it:
 
-* Install the Development Environment
+* Install [Java 1.6](https://java.com/en/download/) or better
+  - We're not clear if the JVM will work or if you need the JDK.  Try it out and let us know!
+* Install Postgres and follow the instructions to setup a basic PlayWithMagic database (below)
 * Pull the source from GitHub
 ```
 $ mkdir PlayWithMagic
 $ cd PlayWithMagic
 $ git init
 $ git pull https://github.com/PlayWithMagic/PlayWithMagic.org
-```
-* Test the application
-```
-$ activator clean
-$ activator test
 ```
 * Start the Play Runtime
 ```
@@ -27,6 +19,13 @@ and point your browser toward `http://localhost:9000`... to see the home page.
 
 
 ###Development Environment
+Who wants to just run PlayWithMagic... Developing against it is the way to go.
+
+* Test the application
+```
+$ activator clean
+$ activator test
+```
 
 #### Install the IntelliJ Integrated Development Environment (IDE)
   + You can download the IntelliJ IDE from [jetbrains.com/idea/download/](https://www.jetbrains.com/idea/download/)
@@ -130,3 +129,9 @@ Also, options within lists will use the same convention:
 
 ####Development Environment Notes
 The application was originally developed on individual Macs.  There are no reasons why the application could not be modified from a Windows or Linux platform, but we haven't done it yet.
+
+###Design Decisions
+As a team, we opted for a top navigation bar (over side navigation) because we felt that having the left-side real-estate would be better used for page content.
+
+The team selected a flat look-and-feel for the application as opposed to a skeuomorphic design. 
+
