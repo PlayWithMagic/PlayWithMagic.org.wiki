@@ -3,6 +3,7 @@ If you want to install this open source application on your own servers, here's 
 
 * Install [Java SE 1.6](https://java.com/en/download/) or better
   - We're not clear if the JVM will work or if you need the JDK.  Try it out and let us know!
+* Install a [minimal Git client](http://git-scm.com/download)
 * Install Postgres and follow the instructions to setup a basic PlayWithMagic database (below)
 * Pull the source from GitHub
 ```
@@ -134,4 +135,3 @@ The application was originally developed on individual Macs.  There are no reaso
 As a team, we opted for a top navigation bar (over side navigation) because we felt that having the left-side real-estate would be better used for page content.
 
 The team selected a flat look-and-feel for the application as opposed to a skeuomorphic design. 
-
