@@ -1,4 +1,4 @@
-###Running your own PlayWithMagic
+### Running your own PlayWithMagic
 If you want to install this open source application on your own servers, here's how you'd go about it:
 
 * [Install Java SE 1.6 JDK](http://www.oracle.com/technetwork/java/javase/downloads/index-jsp-138363.html#javasejdk) or better
@@ -21,7 +21,7 @@ $ activator run
       and is a one-time event.
 
 
-###Installing PostgreSQL Database
+### Installing PostgreSQL Database
 PlayWithMagic runs on Postgres.
 
 #### A few notes about PostgreSQL
@@ -42,7 +42,7 @@ Will create a database named `blob` all lowercase.
 
 * In the Postgres home directory, you'll find a `pg_env.bat` or `pg_env.sh` file that will configure your environment for running Postgres commands.
 
-####Create the database
+#### Create the Database
 * Login to `psql` for the first time as the `postgres` superuser.
 ````
 $ psql postgres postgres
@@ -115,7 +115,7 @@ playwithmagic=#
 ````
 
 
-###Development Environment
+### Development Environment
 We think it's great that you're running PlayWithMagic.  Why stop there?  Got an itch to scratch?  Setup a development environment and have a go at it.
 
 #### Install the IntelliJ Integrated Development Environment (IDE)
@@ -136,7 +136,7 @@ We think it's great that you're running PlayWithMagic.  Why stop there?  Got an 
   + GitHub
   + HTML Tools
 
-####Installing the Less CSS Transpiler into IntelliJ
+#### Installing the Less CSS Transpiler into IntelliJ
 You can read about LESS at [lesscss.org](http://lesscss.org).  We highly recommend learning it to make life with CSS easier.  IntelliJ uses the File Watcher plugin to transpile LESS to CSS.
 
 To install LESS, you'll need to have Node.js installed.  
@@ -158,15 +158,19 @@ Instructions for setup in IntelliJ are at [www.jetbrains.com/idea/help/transpili
 Be sure the path is correct in Preferences > Tools > File Watchers > LESS > Program.  The less compiler (`lessc`) may need to be changed to `/usr/local/bin/lessc`.
 
 ### Testing
+PlayWithMagic has test cases that emulate a browser accessing the application.  Unfortunately, the Play Framework's default browser does not support some important features in PlayWithMagic (see Issue #124), so we've selected Chrome.
 
-* Test the application
+#### Install Chrome and the Chrome Driver
+1. Install the [Chrome browser](https://www.google.com/chrome/) in its default location.
+2. Download Install the [Chrome Driver](https://sites.google.com/a/chromium.org/chromedriver/) plugin
+    - It's a simple executable.  Put it somewhere in the `PATH`
+
+#### Test the application
 ```
 $ activator clean
 $ activator test
 ```
 
-
-### Install the Postgres database
 ### Code Conventions
 The project's coding style is derived from [The Elements of Java Style](http://www.amazon.com/Elements-Java-Style-Reference-Library/dp/0521777682).
 
@@ -178,6 +182,7 @@ The project uses:
 (In IntelliJ, these settings can be found at Preferences > Editor > Code Style)
 
 ### User Interface Conventions
+#### Labels
 Labels within the UI will capitalize All First Letters.  For example:
   + First Name
   + Last Name
@@ -187,11 +192,12 @@ Also, options within lists will use the same convention:
   + Partially Surrounded
   + Requires Specific Angles
 
+#### Look & Feel
+The team selected a flat look-and-feel for the application as opposed to a skeuomorphic design. 
 
-####Development Environment Notes
-The application was originally developed on individual Macs.  There are no reasons why the application could not be modified from a Windows or Linux platform, but we haven't done it yet.
-
-###Design Decisions
+#### Navigation
 As a team, we opted for a top navigation bar (over side navigation) because we felt that having the left-side real-estate would be better used for page content.
 
-The team selected a flat look-and-feel for the application as opposed to a skeuomorphic design. 
+### Development Environment Notes
+The application was originally developed on individual Macs.  There are no reasons why the application could not be modified from a Windows or Linux platform, but we haven't done it yet.
+
