@@ -19,6 +19,75 @@ $ activator run
 and point your browser toward `http://localhost:9000`... to see the home page.
 
 
+###Installing PostgreSQL Database
+<< Note: This is a bit torn up now as I'm testing w/ Windows and testing this process >>
+PlayWithMagic runs on Postgres.  To get started, you'll need to
+
+* Install Postgres from [http://www.postgresql.org/download/](http://www.postgresql.org/download/).
+    - [Links to detailed installation guides can be found here.](https://wiki.postgresql.org/wiki/Detailed_installation_guides)
+    - Windows users may need to accept/run a Microsoft Visual C++ Redistributable.
+    - Take note of the installation directory and the data directory
+    - Take note of the database password.  This is the password assigned to the 'postgres' user.
+    - Take note of the listening port (5432 is the default).
+
+* Create the database
+````
+$ psql postgres postgres
+Password for user postgres:
+postgres=# create database playwithmagic;
+CREATE DATABASE
+\l
+CREATE USER "Mark" WITH SUPERUSER PASSWORD 'changeme';
+ALTER USER myuser WITH SUPERUSER;
+\du
+\q
+````
+
+* Configure security to run `psql PlayWithMagic` from the command line on your localhost without entering a password.
+
+Modify `$POSTGRES_HOME\pg_hba.conf` file to include the following line:
+Mac/Linux
+````
+# TYPE    DATABASE        USER   ADDRESS        METHOD
+local     PlayWithMagic   all                   trust
+host      PlayWithMagic   all    127.0.0.1/32   trust
+````
+Windows
+````
+# TYPE    DATABASE        USER   ADDRESS        METHOD
+host      PlayWithMagic   all    127.0.0.1/32   trust
+````
+
+Note: This should be above lines that look like this:
+````
+host      all             all    127.0.0.1/32   md5
+````
+
+After modifying the `pg_hba.conf`, you may need to restart the Postgres Server with this command:
+````
+$ sudo su - postgres    # Login as the postgres user
+$ export PGDATA=/Library/PostgreSQL/9.4/data
+$ /Library/PostgreSQL/9.4/bin/pg_ctl reload
+$ exit
+````
+or on Windows
+````
+set PGDATA=C:\Program Files\PostgreSQL\9.4\data
+"C:\Program Files\PostgreSQL\9.4\bin\pg_ctl.exe" reload
+````
+
+At this point, you should be able to access the PlayWithMagic database from the command line without requiring a password:
+````
+$ psql PlayWithMagic
+psql (9.4.1)
+Type "help" for help.
+
+PlayWithMagic=#
+````
+
+
+
+
 ###Development Environment
 Who wants to just run PlayWithMagic... Developing against it is the way to go.
 
@@ -68,45 +137,6 @@ Instructions for setup in IntelliJ are at [www.jetbrains.com/idea/help/transpili
 Be sure the path is correct in Preferences > Tools > File Watchers > LESS > Program.  The less compiler (`lessc`) may need to be changed to `/usr/local/bin/lessc`.
 
 ### Install the Postgres database
-PlayWithMagic runs on Postgres.  To get started, you'll need to
-
-* Install Postgres from [http://www.postgresql.org/download/](http://www.postgresql.org/download/).
-
-[Links to detailed installation guides can be found here.](https://wiki.postgresql.org/wiki/Detailed_installation_guides)
-
-* Create the database
-````
-$ psql postgres postgres
-# create database PlayWithMagic;
-CREATE DATABASE
-````
-
-* Ensure you can run `psql PlayWithMagic` from the command line on your localhost without entering a password.
-
-You will likely need to modify your `pg_hba.conf` file to have the following line:
-````
-# TYPE    DATABASE        USER   ADDRESS        METHOD
-local     PlayWithMagic   all                   trust
-host      PlayWithMagic   all    127.0.0.1/32   trust
-````
-
-After modifying the `pg_hba.conf`, you may need to restart the Postgres Server with this command:
-````
-$ sudo su - postgres    # Login as the postgres user
-$ export PGDATA=/Library/PostgreSQL/9.4/data
-$ /Library/PostgreSQL/9.4/bin/pg_ctl reload
-$ exit
-````
-
-At this point, you should be able to access the PlayWithMagic database from the command line without requiring a password:
-````
-$ psql PlayWithMagic
-psql (9.4.1)
-Type "help" for help.
-
-PlayWithMagic=#
-````
-
 ### Code Conventions
 The project's coding style is derived from [The Elements of Java Style](http://www.amazon.com/Elements-Java-Style-Reference-Library/dp/0521777682).
 
