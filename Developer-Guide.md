@@ -16,7 +16,7 @@ $ git pull https://github.com/PlayWithMagic/PlayWithMagic.org
 ```
 $ activator run
 ```
-and point your browser toward `http://localhost:9000`... to see the home page.
+* Point your browser toward `http://localhost:9000`... to see the home page.
 
 
 ###Installing PostgreSQL Database
