@@ -83,8 +83,9 @@ CREATE DATABASE
 
 You will likely need to modify your `pg_hba.conf` file to have the following line:
 ````
-# TYPE    DATABASE        USER   ADDRESS   METHOD
-  local   PlayWithMagic   all              trust
+# TYPE    DATABASE        USER   ADDRESS        METHOD
+local     PlayWithMagic   all                   trust
+host      PlayWithMagic   all    127.0.0.1/32   trust
 ````
 
 After modifying the `pg_hba.conf`, you may need to restart the Postgres Server with this command:
