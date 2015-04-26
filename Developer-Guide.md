@@ -24,57 +24,102 @@ $ activator run
 ###Installing PostgreSQL Database
 << Note: This is a bit torn up now as I'm testing w/ Windows and testing this process >>
 PlayWithMagic runs on Postgres.  To get started, you'll need to
+#### A few notes about PostgreSQL
+* Postgres commands are generally case insensitive.  For example, the command:
+````
+CREATE DATABASE Blob;
+````
+Will create a database named `blob` all lowercase.
+* The `psql` command takes `database` and `username` as its first and second parameters.
+* `psql`'s default `username` is the username you are using from your operating system.  If it's `Mark` (case
+sensitive) then you may need to create a case sensitive username.
 
+#### Installing Postgres
 * Install Postgres from [http://www.postgresql.org/download/](http://www.postgresql.org/download/).
     - [Links to detailed installation guides can be found here.](https://wiki.postgresql.org/wiki/Detailed_installation_guides)
     - Windows users may need to accept/run a Microsoft Visual C++ Redistributable.
     - Take note of the installation directory and the data directory
     - Take note of the database password.  This is the password assigned to the 'postgres' user.
     - Take note of the listening port (5432 is the default).
+    - From the shell, take note of your operating system's username.  On unix/mac, use the command `id`.  In Windows, use the command `echo %username%`.
 
-* Create the database
+* In the Postgres home directory, you'll find a `pg_env.bat` or `pg_env.sh` file that will configure your environment for running Postgres commands.
+
+####Create the database
+* Login to `psql` for the first time as the `postgres` superuser.
 ````
 $ psql postgres postgres
 Password for user postgres:
-postgres=# create database playwithmagic;
-CREATE DATABASE
-\l
-CREATE USER "Mark" WITH SUPERUSER PASSWORD 'changeme';
-ALTER USER myuser WITH SUPERUSER;
-\du
-\q
+postgres=# 
 ````
 
-* Configure security to run `psql PlayWithMagic` from the command line on your localhost without entering a password.
+* Create a Postgres user
+````
+postgres=# CREATE USER "Mark" WITH SUPERUSER PASSWORD 'changeme';
+CREATE ROLE
+postgres=# \du
+                             List of roles
+ Role name |                   Attributes                   | Member of
+-----------+------------------------------------------------+-----------
+ Mark      | Superuser                                      | {}
+ postgres  | Superuser, Create role, Create DB, Replication | {}
+
+postgres=# \q
+$
+````
+
+* Create the PlayWithMagic database
+    - Note: `psql` correctly got the username `Mark` from the operating system
+    - Note: The PlayWithMagic database is all lowercase in Postgres.  This avoids constant quoting and 
+should generally make things easier.
+    - Note: If the database is already created, you can drop it first with `DROP DATABASE playwithmagic;`.  Be sure you know what you're doing first!
+````
+$ psql postgres Mark
+Password for user Mark:
+postgres=# \conninfo
+You are connected to database "postgres" as user "Mark" on host "localhost" at port "5432".
+postgres=# CREATE DATABASE playwithmagic;
+CREATE DATABASE
+postgres=# \l
+                                                   List of databases
+     Name      |  Owner   | Encoding |          Collate           |           Ctype            |   Access privileges
+---------------+----------+----------+----------------------------+----------------------------+-----------------------
+ playwithmagic | Mark     | UTF8     | English_United States.1252 | English_United States.1252 |
+ postgres      | postgres | UTF8     | English_United States.1252 | English_United States.1252 |
+(2 rows)
+postgres=# \q
+$
+````
+
+* Configure security to run `psql PlayWithMagic` from the command line from localhost without entering a password.
 
 Modify `$POSTGRES_HOME\pg_hba.conf` file to include the following line:
 Mac/Linux
 ````
 # TYPE    DATABASE        USER   ADDRESS        METHOD
-local     PlayWithMagic   all                   trust
-host      PlayWithMagic   all    127.0.0.1/32   trust
+local     playwithmagic   all                   trust
+host      playwithmagic   all    127.0.0.1/32   trust
 ````
 Windows
 ````
 # TYPE    DATABASE        USER   ADDRESS        METHOD
-host      PlayWithMagic   all    127.0.0.1/32   trust
+host      playwithmagic   all    127.0.0.1/32   trust
 ````
 
-Note: This should be above lines that look like this:
+Note: This should be above lines that look like this (reading the entire `pg_hba.conf` file is a good thing):
 ````
 host      all             all    127.0.0.1/32   md5
 ````
 
-After modifying the `pg_hba.conf`, you may need to restart the Postgres Server with this command:
+After modifying the `pg_hba.conf`, you need to tell the Postgres Server that the file has been updated:
 ````
 $ sudo su - postgres    # Login as the postgres user
 $ export PGDATA=/Library/PostgreSQL/9.4/data
 $ /Library/PostgreSQL/9.4/bin/pg_ctl reload
 $ exit
 ````
-or on Windows
+or on Windows ('as Administrator')
 ````
-set PGDATA=C:\Program Files\PostgreSQL\9.4\data
 "C:\Program Files\PostgreSQL\9.4\bin\pg_ctl.exe" reload
 ````
 
