@@ -2,7 +2,7 @@
 If you want to install this open source application on your own servers, here's how you'd go about it:
 
 * [Install Java SE 1.6 JDK](http://www.oracle.com/technetwork/java/javase/downloads/index-jsp-138363.html#javasejdk) or better
-  - We're not clear if the JVM will work or if you need the JDK.  Try it out and let us know!
+  - Be sure `javac` is in your path
 * [Install a minimal Git client](http://git-scm.com/download)
 * [Install Postgres](http://www.postgresql.org/download/) and follow the instructions to setup a basic PlayWithMagic database (below)
 * Pull the source from GitHub
