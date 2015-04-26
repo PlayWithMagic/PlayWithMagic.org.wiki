@@ -17,6 +17,8 @@ $ git pull https://github.com/PlayWithMagic/PlayWithMagic.org
 $ activator run
 ```
 * Point your browser to [http://localhost:9000](http://localhost:9000)... to see the home page.
+    - The first time this is run, it can take awhile to download the Play Framework.  This is normal 
+      and is a one-time event.
 
 
 ###Installing PostgreSQL Database
