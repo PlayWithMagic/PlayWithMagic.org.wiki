@@ -113,7 +113,7 @@ Type "help" for help.
 
 playwithmagic=#
 ````
-
+In the end, you may still need to fool with settings in `conf/application.conf` to get everything working.
 
 ### Development Environment
 We think it's great that you're running PlayWithMagic.  Why stop there?  Got an itch to scratch?  Setup a development environment and have a go at it.
@@ -200,4 +200,3 @@ As a team, we opted for a top navigation bar (over side navigation) because we f
 
 ### Development Environment Notes
 The application was originally developed on individual Macs.  There are no reasons why the application could not be modified from a Windows or Linux platform, but we haven't done it yet.
-
