@@ -50,7 +50,7 @@ To implement this change, you will get into three areas:
 ### The Model
 Open `app/models/Routine.java` and add a private String:
 ```
-private String inspiration;        /* What was the inspiration for this routine. */
+@Column(length = GlobalDbInfo.MAX_MULTILINE_TEXT_LENGTH) private String inspiration;        /* What was the inspiration for this routine. */
 */
 ```
 
