@@ -170,6 +170,10 @@ PlayWithMagic has test cases that emulate a browser accessing the application.  
 $ activator clean
 $ activator test
 ```
+or
+```
+$ activator "testOnly tests.TestMagicianCRUD"
+```
 
 ### Code Conventions
 The project's coding style is derived from [The Elements of Java Style](http://www.amazon.com/Elements-Java-Style-Reference-Library/dp/0521777682).
