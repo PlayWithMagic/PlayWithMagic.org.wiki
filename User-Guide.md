@@ -27,6 +27,7 @@ Mobile        | ![Mobile](https://raw.githubusercontent.com/PlayWithMagic/PlayWi
 
 ### Account Management
 You may manage your account after logging in by using the `Welcome, User` menu.
+
 1. Click on the `Welcome, User` menu.
 2. Select `Profile`.
 3. You will be presented with your profile page.
@@ -34,6 +35,7 @@ You may manage your account after logging in by using the `Welcome, User` menu.
 5. When finished, click `Save`.
 
 If at any point you wish to delete your account:
+
 1. Log in
 2. Click on the `Welcome, User` menu.
 3. Select `Profile`.
