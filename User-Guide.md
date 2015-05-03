@@ -41,7 +41,8 @@ If at any point you wish to delete your account:
 3. Select `Profile`.
 4. You will be presented with your profile page.
 5. Click `Delete Account`
-6. Fill in your password to verify that you want to delete your account. **This cannot be reversed once done!**
+6. Fill in your password to verify that you want to delete your account.  
+**This cannot be reversed once done!**  
 7. Click `Delete`.
 8. You will be logged out and redirected to the home page.
 
