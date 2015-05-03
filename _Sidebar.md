@@ -3,6 +3,7 @@
     * [Terminology](https://github.com/PlayWithMagic/PlayWithMagic.org/wiki/Terminology)
   * [Developer Guide](https://github.com/PlayWithMagic/PlayWithMagic.org/wiki/Developer-Guide)
     * [Add a Field](https://github.com/PlayWithMagic/PlayWithMagic.org/wiki/Developer-Guide:-Add-a-Field)
+    * [Set Notes](https://github.com/PlayWithMagic/PlayWithMagic.org/wiki/Set-Notes)
     * [Data Model (Milestone 3)](https://github.com/PlayWithMagic/PlayWithMagic.org/wiki/Datamodel)
     * [Use Cases](https://github.com/PlayWithMagic/PlayWithMagic.org/wiki/Use-Cases)
   * [Project Maintainers](https://github.com/PlayWithMagic/PlayWithMagic.org/wiki/Project-Maintainers)
