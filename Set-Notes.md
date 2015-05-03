@@ -6,6 +6,8 @@ The challenge for most practicing magicians is to create a Set that meets the ne
 
 PlayWithMagic aims to ease the burden of this process by providing suggestions and guidance for Magicians as they construct Sets.
 
+### Overview
+
 ## Workflow
 
 A Magician user of PlayWithMagic may create new Routines, and may also catalog Routines that other users have created.  From this group of Routines, a Magician may then construct a Set.
@@ -23,6 +25,7 @@ On the Create Set page, the Magician will be presented with the following items 
 * Desired Set Length
 * Desired Set Mood
 * Desired Set Venue
+* Desired Cost Cap
 * Introduction
 * Opening Routine & Patter
 * Transition
@@ -54,9 +57,30 @@ The analysis will examine each of these items and provide feedback in turn.
 
 * Insurance Considerations:  If a Routine has an effect that can be considered dangerous, a prompt will display advising the Magician of potential liability considerations.
 
+* Cost:  If the price of materials is over a provided cap, the Set Notes engine will notify the user.
+
+* Difficulty:  If the user is of a certain skill level but a Routine is classified as more difficult, the Set Notes engine will recommend a change of Routine.
+
 ## Set Recommendations
 
 Based on what has already been placed in a Set, the Set Notes tool can create a recommendation of a Routine that may fit in a Set.
 
 # Programming Logistics
 
+The Set Notes engine requires that each Routine be filled out with static elements that can be analyzed.  These static elements are:
+
+* Routine Time to Perform
+* Materials Cost
+* Viewing Angle
+* Effect Type
+* Difficulty
+* (more as needed)
+
+Based on each of these elements, the Set Notes engine will analyze the Set after it has been constructed.
+
+## Analysis Flow
+
+Create Set -> Fill In Details -> Select Routines -> Run Set Notes -> Modify Set -> Completed
+(diagram will replace text flow)
+
+It is important to note that all analyses are SUGGESTIONS, and may be overridden at any point in time.
