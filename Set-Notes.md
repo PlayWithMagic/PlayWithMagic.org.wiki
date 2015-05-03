@@ -22,6 +22,7 @@ On the Create Set page, the Magician will be presented with the following items 
 * Set Description
 * Desired Set Length
 * Desired Set Mood
+* Desired Set Venue
 * Introduction
 * Opening Routine & Patter
 * Transition
@@ -30,6 +31,7 @@ On the Create Set page, the Magician will be presented with the following items 
 * Second, Third, ... n-1 Transition
 * Second, Third, ... n-1 Transition time
 * Final Transition
+* Final Transition Time
 * Closing Routine & Patter
 * Closure
 
@@ -41,9 +43,20 @@ The analysis will examine each of these items and provide feedback in turn.
 
 * Set Length:  Set Notes will notify the Magician if the time of their Routines and Transitions are close to or longer than the desired Set Length
 
-* The Rule of 3:  Typically at most 3 routines are used in a Set before a pause or a break of some type.  These routines should be:
-  * Of different effects
-  * Use different materials (optionally)
-  * Involve a different mood / energy level
-  * Be diverse
+* The Rule of 3:  Typically at most 3 routines are used in a Set before a pause or a break of some type.  More or less may be used as desired by the Magician, but 3 is a preferred number.
+
+* Routine Diversity:  Routines should not reproduce the same effect in sequence.  We will use http://geniimagazine.com/wiki/index.php/Effect_Classification to classify effects.
+
+* Viewing Angle & Venue:  Routines that require specific viewing angles are better for certain venue types than others; recommendations will be made based on the venue specified.  There are only 3 viewing angles:
+  * Front Only
+  * Front and Sides
+  * All Angles
+
+* Insurance Considerations:  If a Routine has an effect that can be considered dangerous, a prompt will display advising the Magician of potential liability considerations.
+
+## Set Recommendations
+
+Based on what has already been placed in a Set, the Set Notes tool can create a recommendation of a Routine that may fit in a Set.
+
+# Programming Logistics
 
