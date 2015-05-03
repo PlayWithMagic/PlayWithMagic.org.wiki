@@ -6,6 +6,44 @@ The challenge for most practicing magicians is to create a Set that meets the ne
 
 PlayWithMagic aims to ease the burden of this process by providing suggestions and guidance for Magicians as they construct Sets.
 
+## Workflow
 
+A Magician user of PlayWithMagic may create new Routines, and may also catalog Routines that other users have created.  From this group of Routines, a Magician may then construct a Set.
 
+The Magician follows this workflow for getting to the Set Builder.
+
+1. Log into the website
+2. Click on the `Welcome $username` menu
+3. Select the `Create Set` option
+
+On the Create Set page, the Magician will be presented with the following items to fill in regarding a set:
+
+* Set Name
+* Set Description
+* Desired Set Length
+* Desired Set Mood
+* Introduction
+* Opening Routine & Patter
+* Transition
+* Transition Time
+* Second, Third, ... n-1 Routine & Patter
+* Second, Third, ... n-1 Transition
+* Second, Third, ... n-1 Transition time
+* Final Transition
+* Closing Routine & Patter
+* Closure
+
+Once filled in, the Magician may click on a `Provide Set Notes` button.  This will analyze the provided data against the chosen Routines, and offer advice on how to improve or avoid pitfalls with building the Set.
+
+## Set Analysis
+
+The analysis will examine each of these items and provide feedback in turn.
+
+* Set Length:  Set Notes will notify the Magician if the time of their Routines and Transitions are close to or longer than the desired Set Length
+
+* The Rule of 3:  Typically at most 3 routines are used in a Set before a pause or a break of some type.  These routines should be:
+  * Of different effects
+  * Use different materials (optionally)
+  * Involve a different mood / energy level
+  * Be diverse
 
