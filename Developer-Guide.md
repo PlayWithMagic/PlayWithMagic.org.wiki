@@ -185,6 +185,8 @@ The project uses:
 
 (In IntelliJ, these settings can be found at Preferences > Editor > Code Style)
 
+By convention when we refer to entities in JavaDocs, we tend to capitalize them:  Magician, Set, Routine, etc.
+
 ### User Interface Conventions
 #### Labels
 Labels within the UI will capitalize All First Letters.  For example:
