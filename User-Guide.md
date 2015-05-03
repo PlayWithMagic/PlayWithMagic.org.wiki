@@ -15,9 +15,11 @@ Desktop       | ![Desktop](https://raw.githubusercontent.com/PlayWithMagic/PlayW
 Mobile        | ![Mobile](https://raw.githubusercontent.com/PlayWithMagic/PlayWithMagic.org/master/doc/images/createUserMobile.png)
 
 ### Account Creation
-1. Create an account by clicking on the "Join the Community Today!" button on the home page, or the Signup button in the menu bar on any page of the site.
+1. Create an account by clicking on the "Join the Community Today!" button on the home page, or the `Signup` button in the menu bar on any page of the site.
 2. Follow the on-screen instructions to fill out your account details.
 3. Once your account has been registered, you will be redirected to the home page.  From here you may follow the Login instructions.
+
+Please note that the Account Creation details are only the minimal amount necessary to create your account; you will get much more out of the site if you fill in the rest of the details of your profile!
 
 ### Login
 1. Click the Login button in the menu bar.
