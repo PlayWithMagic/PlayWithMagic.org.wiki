@@ -44,22 +44,22 @@ Once filled in, the Magician may click on a `Provide Set Notes` button.  This wi
 
 The analysis will examine each of these items and provide feedback in turn.
 
-* Set Length:  Set Notes will notify the Magician if the time of their Routines and Transitions are close to or longer than the desired Set Length
+* **Set Length**:  Set Notes will notify the Magician if the time of their Routines and Transitions are close to or longer than the desired Set Length
 
-* The Rule of 3:  Typically at most 3 routines are used in a Set before a pause or a break of some type.  More or less may be used as desired by the Magician, but 3 is a preferred number.
+* **The Rule of 3**:  Typically at most 3 routines are used in a Set before a pause or a break of some type.  More or less may be used as desired by the Magician, but 3 is a preferred number.
 
-* Routine Diversity:  Routines should not reproduce the same effect in sequence.  We will use http://geniimagazine.com/wiki/index.php/Effect_Classification to classify effects.
+* **Routine Diversity**:  Routines should not reproduce the same effect in sequence.  We will use http://geniimagazine.com/wiki/index.php/Effect_Classification to classify effects.
 
-* Viewing Angle & Venue:  Routines that require specific viewing angles are better for certain venue types than others; recommendations will be made based on the venue specified.  There are only 3 viewing angles:
+* **Viewing Angle & Venue**:  Routines that require specific viewing angles are better for certain venue types than others; recommendations will be made based on the venue specified.  There are only 3 viewing angles:
   * Front Only
   * Front and Sides
   * All Angles
 
-* Insurance Considerations:  If a Routine has an effect that can be considered dangerous, a prompt will display advising the Magician of potential liability considerations.
+* **Insurance Considerations**:  If a Routine has an effect that can be considered dangerous, a prompt will display advising the Magician of potential liability considerations.
 
-* Cost:  If the price of materials is over a provided cap, the Set Notes engine will notify the user.
+* **Cost**:  If the price of materials is over a provided cap, the Set Notes engine will notify the user.
 
-* Difficulty:  If the user is of a certain skill level but a Routine is classified as more difficult, the Set Notes engine will recommend a change of Routine.
+* **Difficulty**:  If the user is of a certain skill level but a Routine is classified as more difficult, the Set Notes engine will recommend a change of Routine.
 
 ## Set Recommendations
 
