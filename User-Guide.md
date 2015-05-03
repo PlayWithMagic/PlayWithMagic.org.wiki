@@ -19,7 +19,7 @@ Mobile        | ![Mobile](https://raw.githubusercontent.com/PlayWithMagic/PlayWi
 
 ## Creating Routines
 
-A Routine is a specific Magic Trick or Effect.
+A Routine is a specific Magic Trick or Effect.  Routines are community owned (like a Wiki).  Anyone can edit information about a Routine.  In the future, Magicians will have their own 'Rendition' of a Routine.
 
 ScreenType    | Screenshot
 -------------- | ----------------
