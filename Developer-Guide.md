@@ -204,3 +204,10 @@ As a team, we opted for a top navigation bar (over side navigation) because we f
 
 ### Development Environment Notes
 The application was originally developed on individual Macs.  There are no reasons why the application could not be modified from a Windows or Linux platform, but we haven't done it yet.
+
+### Other Major Design Decisions
+#### Routines Will Be Maintained by the Community
+See Issue #187 Routines will be more like Wikis - maintained by the community #187
+In Play With Magic, Routines will not be 'owned' by individual users. Any user can create a routine. Only administrators can delete a routine. Someday we should support wiki-like change tracking/control, but that's way down the road.
+
+We have envisioned the notion of Renditions... which is how an individual user performs a routine. Renditions would be owned by Magicians.
