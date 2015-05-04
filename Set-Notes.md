@@ -6,9 +6,9 @@ The challenge for most practicing magicians is to create a Set that meets the ne
 
 PlayWithMagic aims to ease the burden of this process by providing suggestions and guidance for Magicians as they construct Sets.
 
-### Overview
+## Overview
 
-## Workflow
+### Workflow
 
 A Magician user of PlayWithMagic may create new Routines, and may also catalog Routines that other users have created.  From this group of Routines, a Magician may then construct a Set.
 
@@ -40,7 +40,7 @@ On the Create Set page, the Magician will be presented with the following items 
 
 Once filled in, the Magician may click on a `Provide Set Notes` button.  This will analyze the provided data against the chosen Routines, and offer advice on how to improve or avoid pitfalls with building the Set.
 
-## Set Analysis
+### Set Analysis
 
 The analysis will examine each of these items and provide feedback in turn.
 
@@ -61,7 +61,7 @@ The analysis will examine each of these items and provide feedback in turn.
 
 * **Difficulty**:  If the user is of a certain skill level but a Routine is classified as more difficult, the Set Notes engine will recommend a change of Routine.
 
-## Set Recommendations
+### Set Recommendations
 
 Based on what has already been placed in a Set, the Set Notes tool can create a recommendation of a Routine that may fit in a Set.
 
