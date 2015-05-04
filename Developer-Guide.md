@@ -153,7 +153,7 @@ Install the File Watchers IntelliJ plugin:
 
 From IntelliJ, go to Preferences > Plugins to search for File Watchers.  This will show that there's no local plugin, and direct you to search online.  Once you find and install it, it should do the rest from there.
 
-Instructions for setup in IntelliJ are at [www.jetbrains.com/idea/help/transpiling-sass-less-and-scss-to-css.html](www.jetbrains.com/idea/help/transpiling-sass-less-and-scss-to-css.html).
+Instructions for setup in IntelliJ are at [www.jetbrains.com/idea/help/transpiling-sass-less-and-scss-to-css.html](https://www.jetbrains.com/idea/help/transpiling-sass-less-and-scss-to-css.html).
 
 Be sure the path is correct in Preferences > Tools > File Watchers > LESS > Program.  The less compiler (`lessc`) may need to be changed to `/usr/local/bin/lessc`.
 
