@@ -1,6 +1,7 @@
 * [Home](https://github.com/PlayWithMagic/PlayWithMagic.org/wiki)
   * [User Guide](https://github.com/PlayWithMagic/PlayWithMagic.org/wiki/User-Guide)
     * [Account Creation and Management](https://github.com/PlayWithMagic/PlayWithMagic.org/wiki/Account-Creation-and-Management)
+    * [Routines](https://github.com/PlayWithMagic/PlayWithMagic.org/wiki/Routines)
     * [Terminology](https://github.com/PlayWithMagic/PlayWithMagic.org/wiki/Terminology)
   * [Developer Guide](https://github.com/PlayWithMagic/PlayWithMagic.org/wiki/Developer-Guide)
     * [Add a Field](https://github.com/PlayWithMagic/PlayWithMagic.org/wiki/Developer-Guide:-Add-a-Field)
