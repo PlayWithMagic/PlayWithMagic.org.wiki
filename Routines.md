@@ -8,12 +8,12 @@ Mobile        | ![Mobile](https://raw.githubusercontent.com/PlayWithMagic/PlayWi
 
 To add your own Routine:
 
-1. First login to the website.
-1. Click on the `Welcome, user` menu in the nav bar and click `Create Routine`.
-2. Fill in all of the applicable details about your Routine, and be sure to be thorough!  Other magicians will also be reading your posted Routine, and may want to learn how to do the Routine that you're posting.
-3. If you wish, you may also add Materials to a Routine.  Make sure that you've filled in the Name, Description, and the Duration for the Routine, then click on the `Add Material` button at the top of the Materials list.
-4. Fill in the Material information, then click the Add button to save it.  You may repeat this for each Material that your Routine requires.
-5. Once you've finished filling in the Routine data and adding Materials, click "Add" at the bottom of the Create Routine screen.
+1. Login to the website.
+2. Click on the `Welcome, user` menu in the nav bar and click `Create Routine`.
+3. Fill in all of the applicable details about your Routine, and be sure to be thorough!  Other magicians will also be reading your posted Routine, and may want to learn how to do the Routine that you're posting.
+4. If you wish, you may also add Materials to a Routine.  Make sure that you've filled in the Name, Description, and the Duration for the Routine, then click on the `Add Material` button at the top of the Materials list.
+5. Fill in the Material information, then click the Add button to save it.  You may repeat this for each material that your Routine requires.
+6. Once you've finished filling in the Routine data and adding Materials, click "Add" at the bottom of the Create Routine screen.
 
 ## Browsing Routines
 
