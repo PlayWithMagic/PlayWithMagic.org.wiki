@@ -1,22 +1,22 @@
 ### Running your own PlayWithMagic
 If you want to install this open source application on your own servers, here's how you'd go about it:
 
-* [Install Java SE 1.6 JDK](http://www.oracle.com/technetwork/java/javase/downloads/index-jsp-138363.html#javasejdk) or better
+1. [Install Java SE 1.6 JDK](http://www.oracle.com/technetwork/java/javase/downloads/index-jsp-138363.html#javasejdk) or better
   - Be sure `javac` is in your path
-* [Install a minimal Git client](http://git-scm.com/download)
-* [Install Postgres](http://www.postgresql.org/download/) and follow the instructions to setup a basic PlayWithMagic database (below)
-* Pull the source from GitHub
+2. [Install a minimal Git client](http://git-scm.com/download)
+3. [Install Postgres](http://www.postgresql.org/download/) and follow the instructions to setup a basic PlayWithMagic database (below)
+4. Pull the source from GitHub
 ```
 $ mkdir PlayWithMagic
 $ cd PlayWithMagic
 $ git init
 $ git pull https://github.com/PlayWithMagic/PlayWithMagic.org
 ```
-* Start the Play Runtime
+5. Start the Play Runtime
 ```
 $ activator run
 ```
-* Point your browser to [http://localhost:9000](http://localhost:9000)... to see the home page.
+6. Point your browser to [http://localhost:9000](http://localhost:9000)... to see the home page.
     - The first time this is run, it can take awhile to download the Play Framework.  This is normal 
       and is a one-time event.
 
