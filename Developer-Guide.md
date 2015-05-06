@@ -159,7 +159,7 @@ You can read about LESS at [lesscss.org](http://lesscss.org).  We highly recomme
     npm install -g less
     ```
 
-Full instructions can be found at the [lesscss.org](http://lesscss.org) website.  
+    Full instructions can be found at the [lesscss.org](http://lesscss.org) website.  
 
 3. Install the File Watchers IntelliJ plugin:
 
