@@ -162,6 +162,7 @@ You can read about LESS at [lesscss.org](http://lesscss.org).  We highly recomme
    Full instructions can be found at the [lesscss.org](http://lesscss.org) website.  
 
 3. Install the File Watchers IntelliJ plugin:
+
    From IntelliJ, go to Preferences > Plugins to search for File Watchers.  This will show that there's no local plugin, and direct you to search online.  Once you find and install it, it should do the rest from there.
 
    Instructions for setup in IntelliJ are at [www.jetbrains.com/idea/help/transpiling-sass-less-and-scss-to-css.html](https://www.jetbrains.com/idea/help/transpiling-sass-less-and-scss-to-css.html).
