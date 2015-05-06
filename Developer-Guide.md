@@ -14,7 +14,7 @@ If you want to install this open source application on your own servers, here's 
     $ git pull https://github.com/PlayWithMagic/PlayWithMagic.org
     ````
 5. Start the Play Runtime
-    $ activator run
+    ```$ activator run```
 6. Point your browser to [http://localhost:9000](http://localhost:9000)... to see the home page.
     - The first time this is run, it can take awhile to download the Play Framework.  This is normal 
       and is a one-time event.
