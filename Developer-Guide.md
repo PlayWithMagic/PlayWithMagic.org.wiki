@@ -6,7 +6,8 @@ If you want to install this open source application on your own servers, here's 
 2. [Install a minimal Git client](http://git-scm.com/download)
 3. [Install Postgres](http://www.postgresql.org/download/) and follow the instructions to setup a basic PlayWithMagic database (below)
 4. Pull the source from GitHub
-```$ mkdir PlayWithMagic
+```
+$ mkdir PlayWithMagic
 $ cd PlayWithMagic
 $ git init
 $ git pull https://github.com/PlayWithMagic/PlayWithMagic.org
