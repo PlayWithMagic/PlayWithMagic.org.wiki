@@ -2,12 +2,13 @@
 
 To get started, go to the homepage URL at [https://www.playwithmagic.org/](https://www.playwithmagic.org).
 
+### Account Creation
+
 ScreenType    | Screenshot
 -------------- | ----------------
 Desktop       | ![Desktop](https://github.com/PlayWithMagic/PlayWithMagic.org/blob/master/doc/images/signupDesktop.png)
 Mobile        | ![Mobile](https://github.com/PlayWithMagic/PlayWithMagic.org/blob/master/doc/images/signupMobile.png)
 
-### Account Creation
 1. Create an account by clicking on the "Join the Community Today!" button on the home page, or the `Signup` button in the menu bar on any page of the site.
 2. Follow the on-screen instructions to fill out your account details.  Please note that the following information is required for each account:
   * First Name
@@ -20,6 +21,11 @@ Mobile        | ![Mobile](https://github.com/PlayWithMagic/PlayWithMagic.org/blo
 Please note that the Account Creation details are only the minimal amount necessary to create your account; you will get much more out of the site if you fill in the rest of the details of your profile!  We'll get to that step in Account Management.
 
 ### Login
+
+ScreenType    | Screenshot
+-------------- | ----------------
+Desktop       | ![Desktop](https://github.com/PlayWithMagic/PlayWithMagic.org/blob/master/doc/images/loginDesktop.png)
+Mobile        | ![Mobile](https://github.com/PlayWithMagic/PlayWithMagic.org/blob/master/doc/images/loginMobile.png)
 
 Now that your account has been created, you may log in.
 
