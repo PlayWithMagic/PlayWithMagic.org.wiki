@@ -54,7 +54,7 @@ Will create a database named `blob` all lowercase.
     - Note: The PlayWithMagic database is all lowercase in Postgres.  This avoids constant quoting and 
 should make things easier.
     - Note: If the database is already created, you can drop it first with `DROP DATABASE playwithmagic;`.  Be sure you know what you're doing first!
-
+    
     ```
     $ psql postgres postgres
     Password for user postgres:
