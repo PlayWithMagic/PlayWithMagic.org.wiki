@@ -35,6 +35,13 @@ Now that your account has been created, you may log in.
 
 
 ### Account Management
+
+ScreenType    | Screenshot
+-------------- | ----------------
+Desktop       | ![Desktop](https://github.com/PlayWithMagic/PlayWithMagic.org/blob/master/doc/images/profileDesktop.png)
+Mobile        | ![Mobile](https://github.com/PlayWithMagic/PlayWithMagic.org/blob/master/doc/images/profileMobile.png)
+
+
 You may manage your account after logging in by using the `Welcome, User` menu.
 
 1. Click on the `Welcome, User` menu.
