@@ -98,28 +98,32 @@ $
         host      all             all    127.0.0.1/32   md5
 
 
-After modifying the `pg_hba.conf`, you need to tell the Postgres Server that the file has been updated:
+5. After modifying the `pg_hba.conf`, you need to tell the Postgres Server that the file has been updated:
+    - Mac/Linux
+        
+        ```
+        $ sudo su - postgres    # Login as the postgres user
+        $ export PGDATA=/Library/PostgreSQL/9.4/data
+        $ /Library/PostgreSQL/9.4/bin/pg_ctl reload
+        $ exit
+        ```
 
-````
-$ sudo su - postgres    # Login as the postgres user
-$ export PGDATA=/Library/PostgreSQL/9.4/data
-$ /Library/PostgreSQL/9.4/bin/pg_ctl reload
-$ exit
-````
-or on Windows ('as Administrator')
-````
-"C:\Program Files\PostgreSQL\9.4\bin\pg_ctl.exe" reload
-````
+    - Windows ('as Administrator')
 
-At this point, you should be able to access the PlayWithMagic database from the command line without requiring a password:
-````
-$ psql playwithmagic
-psql (9.4.1)
-Type "help" for help.
+        ````
+        "C:\Program Files\PostgreSQL\9.4\bin\pg_ctl.exe" reload
+        ````
 
-playwithmagic=#
-````
-In the end, you may still need to fool with settings in `conf/application.conf` to get everything working.
+6. At this point, you should be able to access the PlayWithMagic database from the command line without requiring a password:
+
+    ````
+    $ psql playwithmagic
+    psql (9.4.1)
+    Type "help" for help.
+    playwithmagic=#
+    ````
+
+7. In the end, you may still need to fool with settings in `conf/application.conf` to get everything working.
 
 ### Development Environment
 We think it's great that you're running PlayWithMagic.  Why stop there?  Got an itch to scratch?  Setup a development environment and have a go at it.
