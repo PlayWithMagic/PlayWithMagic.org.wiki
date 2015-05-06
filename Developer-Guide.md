@@ -25,6 +25,7 @@ PlayWithMagic runs on Postgres.
 
 #### A few notes about PostgreSQL
 * Postgres commands are generally case insensitive.  For example, the command:
+
    ````
     CREATE DATABASE Blob;
    ````
