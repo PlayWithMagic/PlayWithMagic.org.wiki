@@ -44,24 +44,25 @@ Will create a database named `blob` all lowercase.
 #### Create the Database
 1. Login to `psql` for the first time as the `postgres` superuser.
 
-````
-$ psql postgres postgres
-Password for user postgres:
-postgres=# 
-````
+    ```
+    $ psql postgres postgres
+    Password for user postgres:
+    postgres=# 
+    ```
 
 2. Create the PlayWithMagic database
     - Note: The PlayWithMagic database is all lowercase in Postgres.  This avoids constant quoting and 
 should make things easier.
     - Note: If the database is already created, you can drop it first with `DROP DATABASE playwithmagic;`.  Be sure you know what you're doing first!
-````
-$ psql postgres postgres
-Password for user postgres:
-postgres=# \conninfo
-You are connected to database "postgres" as user "postgres" on host "localhost" at port "5432".
-postgres=# CREATE DATABASE playwithmagic;
-CREATE DATABASE
-postgres=# \l
+
+    ```
+    $ psql postgres postgres
+    Password for user postgres:
+    postgres=# \conninfo
+    You are connected to database "postgres" as user "postgres" on host "localhost" at port "5432".
+    postgres=# CREATE DATABASE playwithmagic;
+    CREATE DATABASE
+    postgres=# \l
                                                    List of databases
      Name      |  Owner   | Encoding |          Collate           |           Ctype            |   Access privileges
 ---------------+----------+----------+----------------------------+----------------------------+-----------------------
@@ -70,7 +71,7 @@ postgres=# \l
 (2 rows)
 postgres=# \q
 $
-````
+    ```
 
 3. Configure security to run `psql PlayWithMagic` from the command line on localhost without entering a password.
     - This isn't as insecure as it sounds... You can only login this way from localhost.  Remote logins would still require a password.
