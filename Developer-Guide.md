@@ -32,14 +32,14 @@ Will create a database named `blob` all lowercase.
 * The `psql` command takes `database` and `username` as its first and second parameters.
 
 #### Installing Postgres
-* Install Postgres from [http://www.postgresql.org/download/](http://www.postgresql.org/download/).
+1. Install Postgres from [http://www.postgresql.org/download/](http://www.postgresql.org/download/).
     - [Links to detailed installation guides can be found here.](https://wiki.postgresql.org/wiki/Detailed_installation_guides)
     - Windows users may need to accept/run a Microsoft Visual C++ Redistributable.
     - Take note of the installation directory and the data directory
     - Take note of the database password.  This is the password assigned to the 'postgres' user.
     - Take note of the listening port (5432 is the default).
 
-* In the Postgres home directory, you'll find a `pg_env.bat` or `pg_env.sh` file that will configure your environment for running Postgres commands.
+1. In the Postgres home directory, you'll find a `pg_env.bat` or `pg_env.sh` file that will configure your environment for running Postgres commands.
 
 #### Create the Database
 * Login to `psql` for the first time as the `postgres` superuser.
