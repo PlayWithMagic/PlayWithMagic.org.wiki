@@ -39,7 +39,7 @@ Will create a database named `blob` all lowercase.
     - Take note of the database password.  This is the password assigned to the 'postgres' user.
     - Take note of the listening port (5432 is the default).
 
-1. In the Postgres home directory, you'll find a `pg_env.bat` or `pg_env.sh` file that will configure your environment for running Postgres commands.
+2. In the Postgres home directory, you'll find a `pg_env.bat` or `pg_env.sh` file that will configure your environment for running Postgres commands.
 
 #### Create the Database
 * Login to `psql` for the first time as the `postgres` superuser.
