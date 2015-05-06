@@ -1,6 +1,6 @@
-# Welcome to Play With Magic
+# Welcome to PlayWithMagic.org
 
-We're excited to welcome you to the Play With Magic website.  This website is intended to be a community-edited resource of Routines, and a way for you as a Magician to create your own Sets for future performances.
+This website is intended to be a community-edited resource of Routines, and a way for you as a Magician to create your own Sets for future performances.
 
 In this User Guide we will walk through each section of the website, and guide you on its usage.
 
@@ -11,7 +11,7 @@ Mobile        | ![Mobile](https://raw.githubusercontent.com/PlayWithMagic/PlayWi
 
 ## Account Creation, Login, and Management
 
-To get started on creating your account, please [follow the Account Creation and Management Guide](https://github.com/PlayWithMagic/PlayWithMagic.org/wiki/Account-Creation-and-Management).
+To get started create an account followwing the [Account Creation and Management Guide](https://github.com/PlayWithMagic/PlayWithMagic.org/wiki/Account-Creation-and-Management).
 
 ## Routines
 
