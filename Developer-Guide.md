@@ -42,14 +42,15 @@ Will create a database named `blob` all lowercase.
 2. In the Postgres home directory, you'll find a `pg_env.bat` or `pg_env.sh` file that will configure your environment for running Postgres commands.
 
 #### Create the Database
-* Login to `psql` for the first time as the `postgres` superuser.
+1. Login to `psql` for the first time as the `postgres` superuser.
+
 ````
 $ psql postgres postgres
 Password for user postgres:
 postgres=# 
 ````
 
-* Create the PlayWithMagic database
+2. Create the PlayWithMagic database
     - Note: The PlayWithMagic database is all lowercase in Postgres.  This avoids constant quoting and 
 should make things easier.
     - Note: If the database is already created, you can drop it first with `DROP DATABASE playwithmagic;`.  Be sure you know what you're doing first!
@@ -71,7 +72,7 @@ postgres=# \q
 $
 ````
 
-* Configure security to run `psql PlayWithMagic` from the command line on localhost without entering a password.
+3. Configure security to run `psql PlayWithMagic` from the command line on localhost without entering a password.
     - This isn't as insecure as it sounds... You can only login this way from localhost.  Remote logins would still require a password.
 
 Modify `$POSTGRES_HOME\pg_hba.conf` file to include the following line:
