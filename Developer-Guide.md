@@ -25,10 +25,10 @@ PlayWithMagic runs on Postgres.
 
 #### A few notes about PostgreSQL
 * Postgres commands are generally case insensitive.  For example, the command:
-````
-CREATE DATABASE Blob;
-````
-Will create a database named `blob` all lowercase.
+   ````
+    CREATE DATABASE Blob;
+   ````
+   Will create a database named `blob` all lowercase.
 * The `psql` command takes `database` and `username` as its first and second parameters.
 
 #### Installing Postgres
