@@ -50,6 +50,12 @@ You may manage your account after logging in by using the `Welcome, User` menu.
 4. Click `Edit Profile` to update your profile information.
 5. When finished, click `Save`.
 
+
+ScreenType    | Screenshot
+-------------- | ----------------
+Desktop       | ![Desktop](https://github.com/PlayWithMagic/PlayWithMagic.org/blob/master/doc/images/editProfileDesktop.png)
+Mobile        | ![Mobile](https://github.com/PlayWithMagic/PlayWithMagic.org/blob/master/doc/images/editProfileMobile.png)
+
 If at any point you wish to delete your account:
 
 1. Log in
