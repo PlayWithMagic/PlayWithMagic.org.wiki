@@ -147,19 +147,21 @@ We think it's great that you're running PlayWithMagic.  Why stop there?  Got an 
   + HTML Tools
 
 #### Installing the Less CSS Transpiler into IntelliJ
-You can read about LESS at [lesscss.org](http://lesscss.org).  We highly recommend learning it to make life with CSS easier.  IntelliJ uses the File Watcher plugin to transpile LESS to CSS.
+You can read about LESS at [lesscss.org](http://lesscss.org).  We highly recommend learning it to make life with CSS easier.  IntelliJ uses the File Watcher plugin to transpile LESS to CSS. LESS requires Node.js to be installed first.
 
-To install LESS, you'll need to have Node.js installed.  
+1. Install Node.js:  
   + About node:  [nodejs.org](https://nodejs.org/download/)
   + Installing node:  [github.com/joyent/node/wiki/Installing-Node.js-via-package-manager](https://github.com/joyent/node/wiki/Installing-Node.js-via-package-manager)
 
-Install less: 
-````
-npm install -g less
-````
-Full instructions are at the [lesscss.org](http://lesscss.org) website.  
+2. Install LESS: 
 
-Install the File Watchers IntelliJ plugin:
+    ```
+    npm install -g less
+    ```
+
+Full instructions can be found at the [lesscss.org](http://lesscss.org) website.  
+
+3. Install the File Watchers IntelliJ plugin:
 
 From IntelliJ, go to Preferences > Plugins to search for File Watchers.  This will show that there's no local plugin, and direct you to search online.  Once you find and install it, it should do the rest from there.
 
