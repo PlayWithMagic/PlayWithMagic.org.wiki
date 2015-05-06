@@ -80,24 +80,24 @@ $
 
     - Mac/Linux
 
-    ```
-    # TYPE    DATABASE        USER   ADDRESS        METHOD
-    local     playwithmagic   all                   trust
-    host      playwithmagic   all    127.0.0.1/32   trust
-    ```
+        ```
+        # TYPE    DATABASE        USER   ADDRESS        METHOD
+        local     playwithmagic   all                   trust
+        host      playwithmagic   all    127.0.0.1/32   trust
+        ```
 
     - Windows
 
-    ```
-    # TYPE    DATABASE        USER   ADDRESS        METHOD
-    host      playwithmagic   all    127.0.0.1/32   trust
-    ```
+        ```
+        # TYPE    DATABASE        USER   ADDRESS        METHOD
+        host      playwithmagic   all    127.0.0.1/32   trust
+        ```
 
-Note: This should be above lines that look like this (reading the entire `pg_hba.conf` file is a good thing):
+    Note: This should be above lines that look like this (reading the entire `pg_hba.conf` file is a good thing):
 
-    ```
-    host      all             all    127.0.0.1/32   md5
-    ```
+        ```
+        host      all             all    127.0.0.1/32   md5
+        ```
 
 After modifying the `pg_hba.conf`, you need to tell the Postgres Server that the file has been updated:
 
