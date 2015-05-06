@@ -159,15 +159,14 @@ You can read about LESS at [lesscss.org](http://lesscss.org).  We highly recomme
     npm install -g less
     ```
 
-    Full instructions can be found at the [lesscss.org](http://lesscss.org) website.  
+   Full instructions can be found at the [lesscss.org](http://lesscss.org) website.  
 
 3. Install the File Watchers IntelliJ plugin:
+   From IntelliJ, go to Preferences > Plugins to search for File Watchers.  This will show that there's no local plugin, and direct you to search online.  Once you find and install it, it should do the rest from there.
 
-From IntelliJ, go to Preferences > Plugins to search for File Watchers.  This will show that there's no local plugin, and direct you to search online.  Once you find and install it, it should do the rest from there.
+   Instructions for setup in IntelliJ are at [www.jetbrains.com/idea/help/transpiling-sass-less-and-scss-to-css.html](https://www.jetbrains.com/idea/help/transpiling-sass-less-and-scss-to-css.html).
 
-Instructions for setup in IntelliJ are at [www.jetbrains.com/idea/help/transpiling-sass-less-and-scss-to-css.html](https://www.jetbrains.com/idea/help/transpiling-sass-less-and-scss-to-css.html).
-
-Be sure the path is correct in Preferences > Tools > File Watchers > LESS > Program.  The less compiler (`lessc`) may need to be changed to `/usr/local/bin/lessc`.
+   Be sure the path is correct in Preferences > Tools > File Watchers > LESS > Program.  The less compiler (`lessc`) may need to be changed to `/usr/local/bin/lessc`.
 
 ### Testing
 PlayWithMagic has test cases that emulate a browser accessing the application.  Unfortunately, the Play Framework's default browser does not support some important features in PlayWithMagic (see Issue #124), so we've selected Chrome.
