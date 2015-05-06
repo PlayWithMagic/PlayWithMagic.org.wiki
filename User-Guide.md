@@ -1,8 +1,8 @@
 # Welcome to PlayWithMagic.org
 
-This website is intended to be a community-edited resource of Routines, and a way for you as a Magician to create your own Sets for future performances.
+This website is intended to be a community-edited resource of Routines, and a way for you as a Magician to create your own Sets for future performances. 
 
-In this User Guide we will walk through each section of the website and show you how to use it.
+We will walk through each section of the website and show you how to use it.
 
 ScreenType    | Screenshot
 -------------- | ----------------
