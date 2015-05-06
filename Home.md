@@ -8,7 +8,7 @@ It is the back end of the live website at [http://www.playwithmagic.org/](http:/
 
 ## User Guide
 
-The [User Guide](https://github.com/PlayWithMagic/PlayWithMagic.org/wiki/User-Guide) will help you navigate and use the live Play With Magic website at [http://www.playwithmagic.org/](http://www.playwithmagic.org/).
+The [User Guide](https://github.com/PlayWithMagic/PlayWithMagic.org/wiki/User-Guide) will help you navigate and use the live Play With Magic website at [https://www.playwithmagic.org/](https://www.playwithmagic.org/).
 
 ## Developer Guide
 
