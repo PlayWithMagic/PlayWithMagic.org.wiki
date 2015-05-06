@@ -1,6 +1,6 @@
 ## Account Creation, Login, and Management
 
-To get started, go to the homepage URL at [http://www.playwithmagic.org/](http://www.playwithmagic.org).
+To get started, go to the homepage URL at [https://www.playwithmagic.org/](https://www.playwithmagic.org).
 
 ScreenType    | Screenshot
 -------------- | ----------------
