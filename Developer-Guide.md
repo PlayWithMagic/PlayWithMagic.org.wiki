@@ -12,7 +12,7 @@ If you want to install this open source application on your own servers, here's 
     $ cd PlayWithMagic
     $ git init
     $ git pull https://github.com/PlayWithMagic/PlayWithMagic.org
-    ````
+    ```
 5. Start the Play Runtime
     ```$ activator run```
 6. Point your browser to [http://localhost:9000](http://localhost:9000)... to see the home page.
