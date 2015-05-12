@@ -20,11 +20,15 @@ Like any community, Magicians have their own terminology to refer to various thi
 
 - **Misdirection**:  Techniques for controlling attention.  Usually unbeknownst to the audience.
 
+- **Note**:  Constructive criticism or stage direction. Ideas about a routine or set shared with the magician performing it.
+
 - **Patter**: The story component of a routine.  Sometimes called dialogue, dressing or presentation.  Patter styles differ from magician to magician and set to set.
 
 - **Plot**: A categorization of stories.  See [The Seven Basic Plots](http://en.wikipedia.org/wiki/The_Seven_Basic_Plots).
 
 - **Reset**: The process of restoring a routine.  Usually from its completed state back to the starting state.  Working magicians prefer routines that self-reset (at the end of the routine, it's ready to perform again without any additional preparation).
+
+- **Rendition**: An individual magician's performance of a Routine.
 
 - **Routine**: A self-contained magic trick.  Similar to a short story, routines tend to have characters, plot, a twist and a satisfying conclusion.  A routine can be silent (and still meet the previous requirements) or trans-lingual (the audience and the magician don't speak the same language).  Routines can be as short as a minute or as long as 15 minutes.
 
