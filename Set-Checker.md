@@ -18,23 +18,8 @@ On the Create Set page, the Magician will be presented with the following items 
 
 * Set Name
 * Set Description
-* Desired Set Length
-* Desired Set Mood
-* Desired Set Venue
-* Desired Cost Cap
-* Introduction
-* Opening Routine & Patter
-* Transition
-* Transition Time
-* Second, Third, ... n-1 Routine & Patter
-* Second, Third, ... n-1 Transition
-* Second, Third, ... n-1 Transition time
-* Final Transition
-* Final Transition Time
-* Closing Routine & Patter
-* Closure
 
-Once filled in, the Magician may click on a `Provide Set Notes` button.  This will analyze the provided data against the chosen Routines, and offer advice on how to improve or avoid pitfalls with building the Set.
+Once filled in, the Magician may click on a `Add` button.  This will save the set.
 
 ### Set Analysis
 
@@ -44,18 +29,7 @@ The analysis will examine each of these items and provide feedback in turn.
 
 * **The Rule of 3**:  Typically at most 3 routines are used in a Set before a pause or a break of some type.  More or less may be used as desired by the Magician, but 3 is a preferred number.
 
-* **Routine Diversity**:  Routines should not reproduce the same effect in sequence.  We will use http://geniimagazine.com/wiki/index.php/Effect_Classification to classify effects.
-
-* **Viewing Angle & Venue**:  Routines that require specific viewing angles are better for certain venue types than others; recommendations will be made based on the venue specified.  There are only 3 viewing angles:
-  * Front Only
-  * Front and Sides
-  * All Angles
-
-* **Insurance Considerations**:  If a Routine has an effect that can be considered dangerous, a prompt will display advising the Magician of potential liability considerations.
-
 * **Cost**:  If the price of materials is over a provided cap, the Set Notes engine will notify the user.
-
-* **Difficulty**:  If the user is of a certain skill level but a Routine is classified as more difficult, the Set Notes engine will recommend a change of Routine.
 
 ### Set Recommendations
 
