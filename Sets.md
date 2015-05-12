@@ -28,3 +28,7 @@ Mobile        | ![Mobile](https://raw.githubusercontent.com/PlayWithMagic/PlayWi
 * Delete a Set by clicking on the Delete button to the right of the Set.
 
 **Be careful, as once a Set is Deleted, it cannot be restored!**
+
+## Checking Sets
+
+Access the Set Checker can by clicking on the `Notes` when you are viewing a Set. Check the [Set Checker](https://github.com/PlayWithMagic/PlayWithMagic.org/wiki/Set-Checker) page for more information on how to use the Set Checker.
