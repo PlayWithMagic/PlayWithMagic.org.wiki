@@ -45,6 +45,11 @@ The analysis will examine each of these items and provide feedback in turn. Clic
 
 Based on what has already been placed in a Set, the Set Notes tool can create a recommendation of a Routine that may fit in a Set.
 
+ScreenType    | Screenshot
+-------------- | ----------------
+Desktop       | ![Desktop](https://raw.githubusercontent.com/PlayWithMagic/PlayWithMagic.org/master/doc/images/viewSetNotesDesktop.png)
+Mobile        | ![Mobile](https://raw.githubusercontent.com/PlayWithMagic/PlayWithMagic.org/master/doc/images/viewSetNotesMobile.png)
+
 # Programming Logistics
 
 The Set Notes engine requires that each Routine be filled out with static elements that can be analyzed.  These static elements are:
