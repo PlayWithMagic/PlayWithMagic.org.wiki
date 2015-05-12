@@ -14,6 +14,11 @@ The Magician follows this workflow for getting to the Set Builder.
 2. Click on the `Welcome $username` menu
 3. Select the `Create Set` option
 
+ScreenType    | Screenshot
+-------------- | ----------------
+Desktop       | ![Desktop](https://raw.githubusercontent.com/PlayWithMagic/PlayWithMagic.org/master/doc/images/createSetSetNotesDesktop.png)
+Mobile        | ![Mobile](https://raw.githubusercontent.com/PlayWithMagic/PlayWithMagic.org/master/doc/images/createSetSetNotesMobile.png)
+
 On the Create Set page, the Magician will be presented with the following items to fill in regarding a set:
 
 * Set Name
@@ -22,6 +27,11 @@ On the Create Set page, the Magician will be presented with the following items 
 Once filled in, the Magician may click on a `Add` button.  This will save the set.
 
 ### Set Analysis
+
+ScreenType    | Screenshot
+-------------- | ----------------
+Desktop       | ![Desktop](https://raw.githubusercontent.com/PlayWithMagic/PlayWithMagic.org/master/doc/images/viewSetSetNotesDesktop.png)
+Mobile        | ![Mobile](https://raw.githubusercontent.com/PlayWithMagic/PlayWithMagic.org/master/doc/images/viewSetSetNotesMobile.png)
 
 The analysis will examine each of these items and provide feedback in turn. Click on the `Notes` button when you are viewing a set to analyze the set against the following rules:
 
