@@ -28,11 +28,6 @@ Once filled in, the Magician may click on a `Add` button.  This will save the se
 
 ### Set Analysis
 
-ScreenType    | Screenshot
--------------- | ----------------
-Desktop       | ![Desktop](https://raw.githubusercontent.com/PlayWithMagic/PlayWithMagic.org/master/doc/images/viewSetSetNotesDesktop.png)
-Mobile        | ![Mobile](https://raw.githubusercontent.com/PlayWithMagic/PlayWithMagic.org/master/doc/images/viewSetSetNotesMobile.png)
-
 The analysis will examine each of these items and provide feedback in turn. Click on the `Notes` button when you are viewing a set to analyze the set against the following rules:
 
 * **Set Length**:  Set Notes will notify the Magician if the time of their Routines and Transitions are close to or longer than the desired Set Length
@@ -40,6 +35,11 @@ The analysis will examine each of these items and provide feedback in turn. Clic
 * **The Rule of 3**:  Typically at most 3 routines are used in a Set before a pause or a break of some type.  More or less may be used as desired by the Magician, but 3 is a preferred number.
 
 * **Cost**:  If the price of materials is over a provided cap, the Set Notes engine will notify the user.
+
+ScreenType    | Screenshot
+-------------- | ----------------
+Desktop       | ![Desktop](https://raw.githubusercontent.com/PlayWithMagic/PlayWithMagic.org/master/doc/images/viewSetSetNotesDesktop.png)
+Mobile        | ![Mobile](https://raw.githubusercontent.com/PlayWithMagic/PlayWithMagic.org/master/doc/images/viewSetSetNotesMobile.png)
 
 ### Set Recommendations
 
