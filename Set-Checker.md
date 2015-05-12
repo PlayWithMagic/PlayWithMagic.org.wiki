@@ -23,7 +23,7 @@ Once filled in, the Magician may click on a `Add` button.  This will save the se
 
 ### Set Analysis
 
-The analysis will examine each of these items and provide feedback in turn.
+The analysis will examine each of these items and provide feedback in turn. Click on the `Notes' button when you are viewing a set to analyze the set against the following rules:
 
 * **Set Length**:  Set Notes will notify the Magician if the time of their Routines and Transitions are close to or longer than the desired Set Length
 
@@ -41,16 +41,16 @@ The Set Notes engine requires that each Routine be filled out with static elemen
 
 * Routine Time to Perform
 * Materials Cost
-* Viewing Angle
-* Effect Type
-* Difficulty
-* (more as needed)
 
 Based on each of these elements, the Set Notes engine will analyze the Set after it has been constructed.
 
 ## Analysis Flow
 
-Create Set -> Fill In Details -> Select Routines -> Run Set Notes -> Modify Set -> Completed
-(diagram will replace text flow)
+1. Create Set
+2. Fill In Details
+3. Select Routines
+4. Run Set Notes
+5. Modify Set
+6. Completed
 
 It is important to note that all analyses are SUGGESTIONS, and may be overridden at any point in time.
