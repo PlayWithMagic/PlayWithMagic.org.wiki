@@ -7,7 +7,7 @@
     * [Terminology](https://github.com/PlayWithMagic/PlayWithMagic.org/wiki/Terminology)
   * [Developer Guide](https://github.com/PlayWithMagic/PlayWithMagic.org/wiki/Developer-Guide)
     * [Add a Field](https://github.com/PlayWithMagic/PlayWithMagic.org/wiki/Developer-Guide:-Add-a-Field)
-    * [Set Notes Design](https://github.com/PlayWithMagic/PlayWithMagic.org/wiki/Set-Notes)
+    * [Set Notes Design](https://github.com/PlayWithMagic/PlayWithMagic.org/wiki/Set-Notes-Design)
     * [Data Model](https://github.com/PlayWithMagic/PlayWithMagic.org/wiki/Datamodel)
     * [Use Cases](https://github.com/PlayWithMagic/PlayWithMagic.org/wiki/Use-Cases)
   * [Project Maintainers](https://github.com/PlayWithMagic/PlayWithMagic.org/wiki/Project-Maintainers)
