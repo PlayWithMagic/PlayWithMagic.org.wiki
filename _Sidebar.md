@@ -3,7 +3,7 @@
     * [Account Creation and Management](https://github.com/PlayWithMagic/PlayWithMagic.org/wiki/Account-Creation-and-Management)
     * [Routines](https://github.com/PlayWithMagic/PlayWithMagic.org/wiki/Routines)
     * [Sets](https://github.com/PlayWithMagic/PlayWithMagic.org/wiki/Sets)
-    * [Set Notes](https://github.com/PlayWithMagic/PlayWithMagic.org/wiki/Set-Checker)
+    * [Set Notes](https://github.com/PlayWithMagic/PlayWithMagic.org/wiki/Set-Notes)
     * [Terminology](https://github.com/PlayWithMagic/PlayWithMagic.org/wiki/Terminology)
   * [Developer Guide](https://github.com/PlayWithMagic/PlayWithMagic.org/wiki/Developer-Guide)
     * [Add a Field](https://github.com/PlayWithMagic/PlayWithMagic.org/wiki/Developer-Guide:-Add-a-Field)
